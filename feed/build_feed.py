@@ -28,21 +28,36 @@ NEW_TARGET = int(os.environ.get("NEW_COUNT", "1365"))
 
 def build_new(root, offers, wanted, now):
     """Фід нових товарів (повні картки) для одноразового імпорту на Prom."""
-    seen, picked = set(wanted), []
-    for el in offers:
-        art = (el.findtext("vendorCode") or "").strip()
-        if not art or art in seen or el.get("available") != "true":
-            continue
-        if not el.findall("picture") or el.findtext("price") is None:
-            continue
-        try:
-            drop = float(el.findtext("price"))
-        except ValueError:
-            continue
-        seen.add(art)
-        picked.append((art, el, drop))
-        if len(picked) >= NEW_TARGET:
-            break
+    fixed_path = os.path.join(HERE, "arts_new.txt")
+    picked = []
+    if os.path.exists(fixed_path):  # список нових товарів зафіксований при першому запуску
+        fixed = open(fixed_path, encoding="utf-8").read().split()
+        by_art = {}
+        for el in offers:
+            a = (el.findtext("vendorCode") or "").strip()
+            if a in fixed and (a not in by_art or (el.get("available") == "true" and by_art[a].get("available") != "true")):
+                by_art[a] = el
+        for a in fixed:
+            if a in by_art and by_art[a].findtext("price") is not None:
+                picked.append((a, by_art[a], float(by_art[a].findtext("price"))))
+    else:
+        seen = set(wanted)
+        for el in offers:
+            art = (el.findtext("vendorCode") or "").strip()
+            if not art or art in seen or el.get("available") != "true":
+                continue
+            if not el.findall("picture") or el.findtext("price") is None:
+                continue
+            try:
+                drop = float(el.findtext("price"))
+            except ValueError:
+                continue
+            seen.add(art)
+            picked.append((art, el, drop))
+            if len(picked) >= NEW_TARGET:
+                break
+        with open(fixed_path, "w", encoding="utf-8") as f:
+            f.write(" ".join(a for a, _, _ in picked))
     used_cat = {el.findtext("categoryId") for _, el, _ in picked}
     out = [f'<?xml version="1.0" encoding="UTF-8"?>\n<yml_catalog date="{now}">\n<shop>\n<name>OpticStor</name>\n'
            '<company>OpticStor</company>\n<url>https://opticstor.prom.ua/</url>\n'
@@ -57,7 +72,7 @@ def build_new(root, offers, wanted, now):
             for x in el.findall(tag):
                 el.remove(x)
         el.set("id", code)
-        el.set("available", "true")
+        el.set("available", el.get("available", "true"))
         ET.SubElement(el, "vendorCode").text = code
         ET.SubElement(el, "price").text = str(shop_price(drop))
         ET.SubElement(el, "quantity_in_stock").text = "1"
@@ -66,6 +81,7 @@ def build_new(root, offers, wanted, now):
     with open(os.path.join(HERE, "new.xml"), "w", encoding="utf-8") as f:
         f.write("".join(out))
     print(f"Нових товарів для імпорту: {len(picked)}")
+    return [(a, drop, el) for a, el, drop in picked]
 
 
 def main() -> int:
@@ -94,6 +110,9 @@ def main() -> int:
         print(f"Підозріло мало товарів у фіді Dropt: {len(found)} з {len(wanted)}", file=sys.stderr)
         return 1
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
+    for a, drop, el in build_new(root, offers, wanted, now):
+        arts.append(a)
+        found[a] = (drop, el.get("available") == "true", "1")
     out = [f'<?xml version="1.0" encoding="UTF-8"?>\n<yml_catalog date="{now}">\n<shop>\n'
            '<name>OpticStor</name>\n<company>OpticStor</company>\n<url>https://opticstor.prom.ua/</url>\n'
            '<currencies><currency id="UAH" rate="1"/></currencies>\n'
@@ -115,7 +134,6 @@ def main() -> int:
     out.append("</offers>\n</shop>\n</yml_catalog>\n")
     with open(os.path.join(HERE, "prom.xml"), "w", encoding="utf-8") as f:
         f.write("".join(out))
-    build_new(root, offers, wanted, now)
     print(f"Готово: {len(found)} з {len(arts)} артикулів знайдено у Dropt")
     return 0
 
