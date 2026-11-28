@@ -2,8 +2,8 @@
 """Збирає YML-фід для Prom.ua з фіду Dropt.
 
 Для кожного артикулу з feed/arts.txt створює пропозицію з id і vendorCode
-`DRT-<артикул>` (той самий код, що у товарів на Prom), ціною за формулою
-магазину та наявністю з Dropt. Результат: feed/prom.xml
+`DRT-<артикул>` (той самий код, що у товарів на Prom), ціною з націнкою 40%
+та наявністю з Dropt. Результат: feed/prom.xml
 """
 import math
 import os
@@ -18,9 +18,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PREFIX = "DRT-"
 
 
+MARKUP = float(os.environ.get("MARKUP_PERCENT") or "40")  # націнка на всі товари, %
+
+
 def shop_price(drop: float) -> int:
-    # (дроп + max(50, 25%)) / 0.853, округлення вгору до 5 грн
-    return int(math.ceil((drop + max(50.0, 0.25 * drop)) / 0.853 / 5) * 5)
+    # ціна Dropt + націнка MARKUP %, округлення вгору до 1 грн
+    return int(math.ceil(drop * (1 + MARKUP / 100.0) - 1e-9))
 
 
 NEW_TARGET = int(os.environ.get("NEW_COUNT", "1365"))
