@@ -13,7 +13,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from xml.sax.saxutils import escape
 
-SRC = os.environ.get("DROPT_FEED_URL") or "https://dropt.in.ua/index.php?route=export/prom&markup=0"
+SRC = os.environ.get("DROPT_FEED_URL") or "https://dropt.in.ua/index.php?route=export/prom&markup=0&ids=uniq"
 HERE = os.path.dirname(os.path.abspath(__file__))
 PREFIX = "DRT-"
 
@@ -23,6 +23,51 @@ def shop_price(drop: float) -> int:
     return int(math.ceil((drop + max(50.0, 0.25 * drop)) / 0.853 / 5) * 5)
 
 
+NEW_TARGET = int(os.environ.get("NEW_COUNT", "1365"))
+
+
+def build_new(root, offers, wanted, now):
+    """Фід нових товарів (повні картки) для одноразового імпорту на Prom."""
+    seen, picked = set(wanted), []
+    for el in offers:
+        art = (el.findtext("vendorCode") or "").strip()
+        if not art or art in seen or el.get("available") != "true":
+            continue
+        if not el.findall("picture") or el.findtext("price") is None:
+            continue
+        try:
+            drop = float(el.findtext("price"))
+        except ValueError:
+            continue
+        seen.add(art)
+        picked.append((art, el, drop))
+        if len(picked) >= NEW_TARGET:
+            break
+    used_cat = {el.findtext("categoryId") for _, el, _ in picked}
+    out = [f'<?xml version="1.0" encoding="UTF-8"?>\n<yml_catalog date="{now}">\n<shop>\n<name>OpticStor</name>\n'
+           '<company>OpticStor</company>\n<url>https://opticstor.prom.ua/</url>\n'
+           '<currencies><currency id="UAH" rate="1"/></currencies>\n<categories>\n']
+    for c in root.findall(".//categories/category"):
+        if c.get("id") in used_cat:
+            out.append(ET.tostring(c, encoding="unicode").strip() + "\n")
+    out.append("</categories>\n<offers>\n")
+    for art, el, drop in picked:
+        code = PREFIX + art
+        for tag in ("url", "prices", "quantity_in_stock", "vendorCode", "price", "model"):
+            for x in el.findall(tag):
+                el.remove(x)
+        el.set("id", code)
+        el.set("available", "true")
+        ET.SubElement(el, "vendorCode").text = code
+        ET.SubElement(el, "price").text = str(shop_price(drop))
+        ET.SubElement(el, "quantity_in_stock").text = "1"
+        out.append(ET.tostring(el, encoding="unicode").strip() + "\n")
+    out.append("</offers>\n</shop>\n</yml_catalog>\n")
+    with open(os.path.join(HERE, "new.xml"), "w", encoding="utf-8") as f:
+        f.write("".join(out))
+    print(f"Нових товарів для імпорту: {len(picked)}")
+
+
 def main() -> int:
     arts = open(os.path.join(HERE, "arts.txt"), encoding="utf-8").read().split()
     wanted = set(arts)
@@ -30,22 +75,21 @@ def main() -> int:
     with urllib.request.urlopen(req, timeout=300) as r:
         data = r.read()
     found = {}
-    for _, el in ET.iterparse(__import__("io").BytesIO(data), events=("end",)):
-        if el.tag != "offer":
-            continue
+    root = ET.fromstring(data)
+    offers = root.findall(".//offer")
+    for el in offers:
         art = (el.findtext("vendorCode") or "").strip()
         if art in wanted:
             try:
                 price = float(el.findtext("price"))
             except (TypeError, ValueError):
-                el.clear()
                 continue
             qty = el.findtext("quantity_in_stock")
             avail = el.get("available", "true") == "true"
             if qty is not None and qty.strip().isdigit() and int(qty) <= 0:
                 avail = False
-            found[art] = (price, avail, qty)
-        el.clear()
+            if art not in found or (avail and not found[art][1]):
+                found[art] = (price, avail, qty)
     if len(found) < len(wanted) * 0.5:
         print(f"Підозріло мало товарів у фіді Dropt: {len(found)} з {len(wanted)}", file=sys.stderr)
         return 1
@@ -71,6 +115,7 @@ def main() -> int:
     out.append("</offers>\n</shop>\n</yml_catalog>\n")
     with open(os.path.join(HERE, "prom.xml"), "w", encoding="utf-8") as f:
         f.write("".join(out))
+    build_new(root, offers, wanted, now)
     print(f"Готово: {len(found)} з {len(arts)} артикулів знайдено у Dropt")
     return 0
 
