@@ -110,9 +110,14 @@ def main() -> int:
         print(f"Підозріло мало товарів у фіді Dropt: {len(found)} з {len(wanted)}", file=sys.stderr)
         return 1
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
+    # Старі товари (додані вручну) Prom не може зіставити з фідом і створює дублі,
+    # тому в фід оновлення входять лише товари, створені самим фідом.
+    arts = []
+    names = {}
     for a, drop, el in build_new(root, offers, wanted, now):
         arts.append(a)
         found[a] = (drop, el.get("available") == "true", "1")
+        names[a] = (el.findtext("name_ua") or el.findtext("name") or PREFIX + a).strip()
     out = [f'<?xml version="1.0" encoding="UTF-8"?>\n<yml_catalog date="{now}">\n<shop>\n'
            '<name>OpticStor</name>\n<company>OpticStor</company>\n<url>https://opticstor.prom.ua/</url>\n'
            '<currencies><currency id="UAH" rate="1"/></currencies>\n'
@@ -126,7 +131,7 @@ def main() -> int:
             q = qty if (avail and qty and qty.strip().isdigit()) else ("1" if avail else "0")
             out.append(f'<offer id="{code}" available="{av}"><price>{p}</price><currencyId>UAH</currencyId>'
                        f'<categoryId>1</categoryId><vendorCode>{code}</vendorCode>'
-                       f'<quantity_in_stock>{q}</quantity_in_stock><name>{escape(code)}</name></offer>\n')
+                       f'<quantity_in_stock>{q}</quantity_in_stock><name>{escape(names.get(art, code))}</name></offer>\n')
         else:  # товару немає у фіді постачальника — позначаємо «немає в наявності»
             out.append(f'<offer id="{code}" available="false"><price>9999</price><currencyId>UAH</currencyId>'
                        f'<categoryId>1</categoryId><vendorCode>{code}</vendorCode>'
