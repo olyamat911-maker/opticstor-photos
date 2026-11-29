@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-29 10:04">
+<yml_catalog date="2026-11-29 13:15">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -198,7 +198,7 @@
 <offer id="DRT-51221" available="true"><price>455</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51221</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Камера Ендоскоп Android та PC Endoscope · Гнучка USB камера 2 метра · Ендоскопічна камера для смартфона, планшета, ноутбука</name></offer>
 <offer id="DRT-51228" available="true"><price>560</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51228</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Професійна окантувальна машинка триммер для стрижки волосся GEEMY GM-6605</name></offer>
 <offer id="DRT-51232" available="true"><price>665</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51232</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Машинка триммер для стрижки волосся, бороди, вусів VGR V-071 бездротова акумуляторна 3 насадки</name></offer>
-<offer id="DRT-51237" available="true"><price>903</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51237</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Рюкзак Swissgear 8810 35 л чоловічий міський/туристичний з відділенням для ноутбука 17"</name></offer>
+<offer id="DRT-51237" available="false"><price>903</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51237</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Рюкзак Swissgear 8810 35 л чоловічий міський/туристичний з відділенням для ноутбука 17"</name></offer>
 <offer id="DRT-51257" available="true"><price>1113</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51257</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Проточний водонагрівач на кран з душем Water Faucet &amp; Shower з нижнім підключенням</name></offer>
 <offer id="DRT-51266" available="true"><price>231</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51266</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Електричний ролик - масажер для обличчя Flawless Contour · Кварцовий вібромасажер для обличчя з насадками</name></offer>
 <offer id="DRT-51281" available="true"><price>518</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51281</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Кріплення для телевізора на стіну · Настінний кронштейн для ТБ 26-55’’</name></offer>
@@ -211,7 +211,7 @@
 <offer id="DRT-51323" available="true"><price>308</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51323</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Тренажер для преса на присосці · Тренажер - фіксатор ніг багатофункціональний SIT-UP AID</name></offer>
 <offer id="DRT-51336" available="true"><price>336</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51336</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Кружка – блендер Juice Cup NG-01 · Фітнес – шейкер для смузі з USB зарядкою · Портативний соковитискач з функцією Power Bank</name></offer>
 <offer id="DRT-51340" available="true"><price>462</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51340</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Органайзер для солодощів Peach Heart Shape · Мінажниця – цукерниця на 5 відсіків · Тарілка для закусок з підставкою для телефону</name></offer>
-<offer id="DRT-51344" available="true"><price>490</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51344</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Дитячий ігровий намет Замок принцеси</name></offer>
+<offer id="DRT-51344" available="true"><price>518</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51344</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Дитячий ігровий намет Замок принцеси</name></offer>
 <offer id="DRT-51353" available="true"><price>203</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51353</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Тендерайзер молоток – розм'якшувач для м'яса голковий · Молоточок – відбивач м'яса Нержавіюча сталь</name></offer>
 <offer id="DRT-51361" available="true"><price>364</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51361</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Регулируемые мерные ложки Набор из 2 шт Adjustable measuring spoon</name></offer>
 <offer id="DRT-51362" available="true"><price>1113</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51362</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Дитячий сейф - скарбничка Поліцейська машина CASH TRUCK з кодовим замком та відбитком пальця</name></offer>
