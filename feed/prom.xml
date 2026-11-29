@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-28 21:58">
+<yml_catalog date="2026-11-29 01:27">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -10,7 +10,7 @@
 <offer id="DRT-13245" available="true"><price>602</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-13245</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Радіоприймач GOLON RX-606</name></offer>
 <offer id="DRT-13257" available="true"><price>1113</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-13257</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Портативний радіоприймач Golon RX-9933 з акумулятором, USB, SD, FM радіо</name></offer>
 <offer id="DRT-50010" available="true"><price>581</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-50010</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Світлодіодна насадка для душу Led Shower Душова лійка з підсвіткою, що змінюється від температури води</name></offer>
-<offer id="DRT-61008" available="true"><price>539</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-61008</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Кронштейн для телевізора Vesa HDL-117В ∙ Настінне кріплення для плазми монітора діагоналлю 14-42 дюйми</name></offer>
+<offer id="DRT-61008" available="false"><price>539</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-61008</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Кронштейн для телевізора Vesa HDL-117В ∙ Настінне кріплення для плазми монітора діагоналлю 14-42 дюйми</name></offer>
 <offer id="DRT-61086" available="true"><price>294</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-61086</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Літаюча фея Flying Fairy Інтерактивна іграшка Лялька для дівчаток з керуванням польотом від руки</name></offer>
 <offer id="DRT-13578" available="true"><price>735</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-13578</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Настільна електроплита Domotec MS-5821 на одну конфорку дискова електрична плитка</name></offer>
 <offer id="DRT-28118" available="true"><price>539</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-28118</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Тестер цифровий мультиметр DT-830 LN</name></offer>

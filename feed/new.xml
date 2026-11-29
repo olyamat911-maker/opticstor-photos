@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-28 21:58">
+<yml_catalog date="2026-11-29 01:27">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -258,7 +258,7 @@ SW2: 7,5-21,0 Мгц;&lt;/p&gt; &lt;p&gt;- телескопічна антена
         <keywords>светодиодная насадка для душа led shower душевая лейка с подсветкой, м, светодиодная насадка для, купить светодиодная насадка, tv-shop</keywords>
         <keywords_ua>світлодіодна насадка для душу led shower душова лійка з підсвіткою, що, світлодіодна насадка для, купити світлодіодна насадка, tv-shop</keywords_ua>
       <vendorCode>DRT-50010</vendorCode><price>581</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-61008" selling_type="r" available="true">
+<offer id="DRT-61008" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>93</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/61/61008_346c7f1beae2.jpeg</picture>
