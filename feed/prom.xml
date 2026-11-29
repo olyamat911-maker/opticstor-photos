@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-29 07:29">
+<yml_catalog date="2026-11-29 10:04">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -676,7 +676,7 @@
 <offer id="DRT-55501" available="true"><price>315</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55501</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Інтерактивна іграшка-годувальниця для собак і котів LY-732</name></offer>
 <offer id="DRT-55503" available="true"><price>602</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55503</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Електричний міні-шуроповерт 47 в 1 у кейсі LY-83 • Кутова акумуляторна викрутка з LED-підсвіткою та набором бітів</name></offer>
 <offer id="DRT-55505" available="true"><price>273</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55505</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Безворсові багаторазові серветки в рулоні 25×25 см • 50 листів для прибирання кухні, ванної та скляних поверхонь</name></offer>
-<offer id="DRT-55508" available="true"><price>1155</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55508</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Дитячий ігровий намет-будиночок із металевим каркасом • Просторий замок для ігор вдома та на вулиці</name></offer>
+<offer id="DRT-55508" available="false"><price>1155</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55508</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Дитячий ігровий намет-будиночок із металевим каркасом • Просторий замок для ігор вдома та на вулиці</name></offer>
 <offer id="DRT-55509" available="true"><price>483</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55509</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Ручний вентилятор ARCTIC COLD Pocket Chill • Портативний міні-вентилятор з LED-підсвіткою та USB-зарядкою</name></offer>
 <offer id="DRT-55520" available="true"><price>651</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55520</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Автомобільний компресор XL-1025 • Насос 12В для шин, човнів і матраців KAR71</name></offer>
 <offer id="DRT-55521" available="true"><price>1113</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55521</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Набір садових інструментів 10 в 1 з кейсом Garden Instrumen • Компактний комплект для городу та дачі</name></offer>
