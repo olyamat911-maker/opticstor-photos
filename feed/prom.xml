@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-29 19:09">
+<yml_catalog date="2026-11-29 21:59">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -436,7 +436,7 @@
 <offer id="DRT-51199" available="true"><price>546</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51199</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Щітка душ для купання собак Pet Bathing Tool</name></offer>
 <offer id="DRT-51205" available="true"><price>273</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51205</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Лопата похідна саперна · Міні-лопата туристична компактна складна 5 в 1</name></offer>
 <offer id="DRT-51206" available="true"><price>637</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51206</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Садові ножиці Секатор AG-6006 200 мм</name></offer>
-<offer id="DRT-51211" available="true"><price>399</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51211</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Роликовий масажер універсальний для всього тіла LOSSO U-5 · Антицелюлітний роликовий масажер Anti Cellulite Massage</name></offer>
+<offer id="DRT-51211" available="false"><price>399</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51211</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Роликовий масажер універсальний для всього тіла LOSSO U-5 · Антицелюлітний роликовий масажер Anti Cellulite Massage</name></offer>
 <offer id="DRT-51222" available="true"><price>196</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51222</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Ложка пластикова універсальна · Половник · Соусниця Nessie</name></offer>
 <offer id="DRT-51235" available="true"><price>665</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51235</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Ручний домашній вакуумний роликовий лімфодренажний антицелюлітний масажер Celluless MD для рук, живота, спини, ніг та сідниць</name></offer>
 <offer id="DRT-51242" available="true"><price>322</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51242</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Тренажер м'яч для боксу · Еспандер пов'язка на голову з м'ячиком Boxing Ball · Fight ball Файт бол м'ячик для боксу на гумці</name></offer>

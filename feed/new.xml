@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-29 19:09">
+<yml_catalog date="2026-11-29 21:59">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -20220,7 +20220,7 @@ XXL завантажувальний отвір та безпечний штов
         <keywords>садовые ножницы секатор ag-6006 200 мм, садовые ножницы секатор, купить садовые ножницы, ag-6006, дом и сад</keywords>
         <keywords_ua>садові ножиці секатор ag-6006 200 мм, садові ножиці секатор, купити садові ножиці, ag-6006, дім і сад</keywords_ua>
       <vendorCode>DRT-51206</vendorCode><price>637</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-51211" selling_type="u" available="true">
+<offer id="DRT-51211" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>73</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/51/51211_0de29c53de14.jpeg</picture>
