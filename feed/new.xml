@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30 07:51">
+<yml_catalog date="2026-11-30 10:38">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -258,7 +258,7 @@ SW2: 7,5-21,0 Мгц;&lt;/p&gt; &lt;p&gt;- телескопічна антена
         <keywords>светодиодная насадка для душа led shower душевая лейка с подсветкой, м, светодиодная насадка для, купить светодиодная насадка, tv-shop</keywords>
         <keywords_ua>світлодіодна насадка для душу led shower душова лійка з підсвіткою, що, світлодіодна насадка для, купити світлодіодна насадка, tv-shop</keywords_ua>
       <vendorCode>DRT-50010</vendorCode><price>581</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-61008" selling_type="r" available="false">
+<offer id="DRT-61008" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>93</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/61/61008_346c7f1beae2.jpeg</picture>
@@ -294,7 +294,7 @@ SW2: 7,5-21,0 Мгц;&lt;/p&gt; &lt;p&gt;- телескопічна антена
 Картонна упаковка (34x23x7 см).&lt;/p&gt;</description_ua>
         <keywords>кронштейн для телевизора vesa hdl-117в, кронштейн для телевизора, купить кронштейн для, tv-приставки, тюнеры, проекторы, крепления</keywords>
         <keywords_ua>кронштейн для телевізора vesa hdl-117в, кронштейн для телевізора, купити кронштейн для, tv-приставки, тюнери, проєктори, кріплення</keywords_ua>
-      <vendorCode>DRT-61008</vendorCode><price>539</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-61008</vendorCode><price>560</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-61086" selling_type="r" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>105</categoryId>
@@ -8480,7 +8480,7 @@ https://www.youtube.com/watch?v=nenvx9ksiHY&lt;/p&gt; &lt;p&gt;Діапазон 
         <keywords>набор маркеров для рисования на спиртовой основе touch 24 шт./ скетч м, набор маркеров для, купить набор маркеров, touch 24, наборы для рисования</keywords>
         <keywords_ua>набір маркерів для малювання та скетчінгу на спиртовій основі touch 24, набір маркерів для, купити набір маркерів, touch 24, набори для малювання</keywords_ua>
       <vendorCode>DRT-60619</vendorCode><price>273</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-62106" selling_type="r" available="true">
+<offer id="DRT-62106" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>318</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/62/62106_4303409bff3d.jpeg</picture>
@@ -12359,7 +12359,7 @@ Salon Nails має досить потужне обертання для обр�
 Заводська упаковка&lt;/p&gt;</description_ua>
         <keywords>фрезер домашний портативный для маникюра и педикюра flawless salon nai, фрезер домашний портативный, купить фрезер домашний, товары для маникюра и педикюра</keywords>
         <keywords_ua>фрезер домашній портативний для манікюру та педикюру flawless salon na, фрезер домашній портативний, купити фрезер домашній, товари для манікюру та педикюру</keywords_ua>
-      <vendorCode>DRT-51719</vendorCode><price>266</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-51719</vendorCode><price>301</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-51725" selling_type="r" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>441</categoryId>
@@ -28767,7 +28767,7 @@ USB-виходи: 2 порти (5V/2A)&lt;/p&gt; &lt;p&gt;Комплектаці
         <keywords>салфетки безворсовые многоразовые в рулоне 25×25 см, салфетки безворсовые многоразовые, купить салфетки безворсовые, кухонная посуда и аксессуары</keywords>
         <keywords_ua>безворсові багаторазові серветки в рулоні 25×25 см, безворсові багаторазові серветки, купити безворсові багаторазові, кухонний посуд та аксесуари</keywords_ua>
       <vendorCode>DRT-55505</vendorCode><price>273</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-55508" selling_type="u" available="false">
+<offer id="DRT-55508" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>318</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/55/55508_ecd6e10dd5db.jpg</picture>
@@ -44721,7 +44721,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>сковорода unique un-5132 18 см с антипригарным гранитным покрытием, сковорода unique un-5132, купить сковорода unique, un-5132, unique, сковородки</keywords>
         <keywords_ua>сковорода unique un-5132 18 см з антипригарним грантовим покриттям, сковорода unique un-5132, купити сковорода unique, un-5132, unique, сковорідки</keywords_ua>
       <vendorCode>DRT-56950</vendorCode><price>539</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-56951" selling_type="r" available="true">
+<offer id="DRT-56951" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>201</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/56/56951_ba75d011a21d.png</picture>
@@ -44818,7 +44818,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
 &lt;p&gt;&lt;strong&gt;Вдалих покупок!&lt;/strong&gt;&lt;/p&gt;</description_ua>
         <keywords>сковорода unique un-5152 20 см с антипригарным мраморным покрытием, сковорода unique un-5152, купить сковорода unique, un-5152, unique, сковородки</keywords>
         <keywords_ua>сковорода unique un-5152 20 см з антипригарним мармуровим покриттям, сковорода unique un-5152, купити сковорода unique, un-5152, unique, сковорідки</keywords_ua>
-      <vendorCode>DRT-56951</vendorCode><price>539</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-56951</vendorCode><price>560</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-56954" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>163</categoryId>
@@ -51952,7 +51952,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>утюжок-плойка raf one-touch 2-в-1 r.4483 идеальная укладка каждый день, утюжок-плойка raf one-touch, купить утюжок-плойка raf, raf, плойки, утюжки, стайлеры</keywords>
         <keywords_ua>праска-плойка raf one-touch 2-в-1 r.4483 ідеальна укладка щодня, праска-плойка raf one-touch, купити праска-плойка raf, raf, плойки, праски, стайлери</keywords_ua>
       <vendorCode>DRT-57294</vendorCode><price>560</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57297" selling_type="r" available="true">
+<offer id="DRT-57297" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>195</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/57/57297_dac2c0006454.png</picture>
@@ -79719,7 +79719,7 @@ S7 USB добре підійде тим, хто хоче отримати про
         <keywords>фотоэпилятор с ледяным охлаждением km-7105 белый, фотоэпилятор ледяным охлаждением, купить фотоэпилятор ледяным, km-7105, эпиляторы, женские бритвы</keywords>
         <keywords_ua>фотоепілятор з льодовим охолодженням km-7105 білий, фотоепілятор льодовим охолодженням, купити фотоепілятор льодовим, km-7105, епілятори, жіночі бритви</keywords_ua>
       <vendorCode>DRT-58085</vendorCode><price>4249</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-58086" selling_type="u" available="true">
+<offer id="DRT-58086" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>171</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/fotoepilyator-kemei-km-7106-bilyy-domashniy-ipl-epilyator-dl-18155.jpg</picture>
