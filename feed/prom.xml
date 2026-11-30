@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30 16:19">
+<yml_catalog date="2026-11-30 19:21">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -124,7 +124,7 @@
 <offer id="DRT-63004" available="true"><price>574</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-63004</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Мобільний міні кондиціонер Arctic Air охолоджувач зволожувач повітря переносний компактний портативний від USB</name></offer>
 <offer id="DRT-61126" available="true"><price>483</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-61126</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Килимок для взуття Clean Step Mat Супервбираючий придверний килимок для підлоги, 70*45см</name></offer>
 <offer id="DRT-79127" available="true"><price>1701</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-79127</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Великий портативний апарат для виготовлення солодкої цукрової вати Candy Maker, 30 см</name></offer>
-<offer id="DRT-79122" available="true"><price>245</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-79122</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Прилад для чищення вух Smart Swab Багаторазова паличка - вухочистка</name></offer>
+<offer id="DRT-79122" available="false"><price>245</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-79122</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Прилад для чищення вух Smart Swab Багаторазова паличка - вухочистка</name></offer>
 <offer id="DRT-50149" available="true"><price>252</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-50149</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Набір ємностей для спецій Seasoning Six Piece Set, 6 баночок ∙ Кухонний набір - спецівниця на підставці ∙ Екопластик</name></offer>
 <offer id="DRT-53068" available="true"><price>301</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-53068</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Кухонные электронные весы SF400 10 кг CG15 PR4</name></offer>
 <offer id="DRT-53072" available="true"><price>301</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-53072</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Роликовий мезоролер - дермаролер ZGTS ∙ Прилад для мезотерапії, 192 голки</name></offer>

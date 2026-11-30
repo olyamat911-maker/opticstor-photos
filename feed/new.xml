@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30 16:19">
+<yml_catalog date="2026-11-30 19:21">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -4905,7 +4905,7 @@ LED діоди: 20 * 0,2 Вт 24 лм 5000K-5500K.&lt;br&gt;
         <keywords>большой портативный аппарат для приготовления сладкой сахарной ваты ca, большой портативный аппарат, купить большой портативный, tv-shop</keywords>
         <keywords_ua>великий портативний апарат для виготовлення солодкої цукрової вати can, великий портативний апарат, купити великий портативний, tv-shop</keywords_ua>
       <vendorCode>DRT-79127</vendorCode><price>1701</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-79122" selling_type="r" available="true">
+<offer id="DRT-79122" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>87</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/79/79122_2ccb357ea138.jpeg</picture>
