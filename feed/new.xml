@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-01 11:27">
+<yml_catalog date="2026-12-01 14:21">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -3873,7 +3873,7 @@ USB кабель&lt;br&gt;
         <keywords>домашний аппарат для приготовления арахисового масла / пасты электриче, домашний аппарат для, купить домашний аппарат, tv-shop</keywords>
         <keywords_ua>домашній апарат для приготування арахісової олії / пасти електричний п, домашній апарат для, купити домашній апарат, tv-shop</keywords_ua>
       <vendorCode>DRT-81018</vendorCode><price>1477</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-60443" selling_type="r" available="true">
+<offer id="DRT-60443" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>264</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/doshka-planshet-malyuy-svitlom-a4-khudozhniy-nabir-dlya-maly-12487-r20261116154137-88a0.jpg</picture>
@@ -3909,7 +3909,7 @@ USB кабель&lt;br&gt;
         <keywords>доска - планшет рисуй светом a4, доска планшет рисуй, купить доска планшет, планшеты и доски для рисования</keywords>
         <keywords_ua>дошка - планшет малюй світлом a4, дошка планшет малюй, купити дошка планшет, планшети та дошки для малювання</keywords_ua>
       <vendorCode>DRT-60443</vendorCode><price>336</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-60446" selling_type="r" available="true">
+<offer id="DRT-60446" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>264</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/60/60446_0ab96367cb74.jpeg</picture>
@@ -70128,7 +70128,7 @@ S7 USB добре підійде тим, хто хоче отримати про
 &lt;p&gt;&lt;strong&gt;Переваги&lt;/strong&gt;&lt;/p&gt;</description_ua>
         <keywords>вакууматор для продуктов домашний кухонный, вакууматор для продуктов, купить вакууматор для, кухонные аксессуары</keywords>
         <keywords_ua>вакууматор для продуктів домашній кухонний, вакууматор для продуктів, купити вакууматор для, кухонні аксесуари</keywords_ua>
-      <vendorCode>DRT-57852</vendorCode><price>854</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-57852</vendorCode><price>805</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-57858" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>239</categoryId>
