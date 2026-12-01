@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-01 20:18">
+<yml_catalog date="2026-12-01 22:54">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -42215,7 +42215,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>многофункциональный мультитул-кредитка mil-tec survivor, многофункциональный мультитул-кредитка mil-tec, купить многофункциональный мультитул-кредитка, набор ручного инструмента</keywords>
         <keywords_ua>многофункциональный мультитул-кредитка mil-tec survivor, многофункциональный мультитул-кредитка mil-tec, купити многофункциональный мультитул-кредитка, набори ручного інструменту</keywords_ua>
       <vendorCode>DRT-56834</vendorCode><price>203</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-56839" selling_type="u" available="true">
+<offer id="DRT-56839" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>236</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/56/56839_a6c67cfeb09b.png</picture>

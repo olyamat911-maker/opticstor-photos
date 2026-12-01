@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-01 20:18">
+<yml_catalog date="2026-12-01 22:54">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -863,7 +863,7 @@
 <offer id="DRT-56825" available="true"><price>2597</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56825</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Відеоняня з гнучким кріпленням SMART WIFI ∙ Відеоняня Smart Wifi з функцією двостороннього зв’язку</name></offer>
 <offer id="DRT-56833" available="true"><price>399</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56833</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Вібраційний електричний масажер для голови Восьминіг LY-634</name></offer>
 <offer id="DRT-56834" available="true"><price>203</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56834</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Многофункциональный мультитул-кредитка Mil-Tec Survivor ∙ Кишеньковий інструмент-мультитул Mil-Tec Survivor</name></offer>
-<offer id="DRT-56839" available="true"><price>1008</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56839</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Автоматичний імпульсний зарядний пристрій 12V MA-1210A із захистом та амперметром</name></offer>
+<offer id="DRT-56839" available="false"><price>1008</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56839</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Автоматичний імпульсний зарядний пристрій 12V MA-1210A із захистом та амперметром</name></offer>
 <offer id="DRT-56844" available="true"><price>1309</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56844</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Портативний акумуляторний компресор з дисплеєм та ліхтариком ∙ Насос для шин автомобіля мотоцикла і велосипеда з цифровим дисплеєм</name></offer>
 <offer id="DRT-56846" available="true"><price>434</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56846</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Килимок для миші карта світу ∙ Ігровий та офісний килимок карта світу</name></offer>
 <offer id="DRT-56852" available="true"><price>889</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56852</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Сейф-скарбничка Ракета електронна музична 852A ∙ Дитячий електронний сейф-скарбничка у формі космічної ракети</name></offer>
