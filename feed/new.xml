@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-02 08:43">
+<yml_catalog date="2026-12-02 10:55">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -41745,7 +41745,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>судки unique un-1511 для кухни, судки unique un-1511, купить судки unique, un-1511, unique, кухонная посуда и аксессуары</keywords>
         <keywords_ua>судки unique un-1511 для кухні, судки unique un-1511, купити судки unique, un-1511, unique, кухонний посуд та аксесуари</keywords_ua>
       <vendorCode>DRT-56812</vendorCode><price>259</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-56815" selling_type="r" available="true">
+<offer id="DRT-56815" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>297</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/56/56815_5c8da487e21b.jpg</picture>
@@ -51525,7 +51525,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <param name="Виробник">Asson</param>
         <param name="Код запчастини">57267</param>
       <vendorCode>DRT-57267</vendorCode><price>315</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57270" selling_type="u" available="true">
+<offer id="DRT-57270" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>119</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/57/57270_e98681e173cf.png</picture>
@@ -60129,7 +60129,7 @@ Circular Saw X-510 допомагає виконувати розпил швид
         <keywords>набор акриловых маркеров map-08, набор акриловых маркеров, купить набор акриловых, map-08, наборы для рисования</keywords>
         <keywords_ua>набір акрилових маркерів map-08, набір акрилових маркерів, купити набір акрилових, map-08, набори для малювання</keywords_ua>
       <vendorCode>DRT-57592</vendorCode><price>392</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57593" selling_type="u" available="true">
+<offer id="DRT-57593" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>111</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/nabir-akrylovykh-markeriv-map-09-markery-dlya-malyuvannya-de-17655.jpg</picture>
@@ -67125,7 +67125,7 @@ S7 USB добре підійде тим, хто хоче отримати про
         <keywords>садовый фонарь на солнечной батарее сказочный домик в форме гриба, садовый фонарь солнечной, купить садовый фонарь, фонари, фонарики и led светильники</keywords>
         <keywords_ua>садовий ліхтар на сонячній батареї казковий будиночок у формі гриба, садовий ліхтар сонячній, купити садовий ліхтар, ліхтарі, ліхтарики та led світильники</keywords_ua>
       <vendorCode>DRT-57778</vendorCode><price>525</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57779" selling_type="u" available="true">
+<offer id="DRT-57779" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>152</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/sadovyy-likhtar-na-sonyachniy-batareyi-vulychnyy-dekoratyvny-17842.jpg</picture>
