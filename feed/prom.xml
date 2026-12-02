@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-02 20:10">
+<yml_catalog date="2026-12-02 22:59">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -1073,7 +1073,7 @@
 <offer id="DRT-57651" available="true"><price>560</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57651</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Праска-випрямляч для волосся GEMEI GM-2955S з турмаліновим покриттям</name></offer>
 <offer id="DRT-57652" available="true"><price>560</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57652</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Плойка-праска для волосся GEMEI GM-2961 2 в 1</name></offer>
 <offer id="DRT-57653" available="true"><price>1274</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57653</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Щипці для волосся VGR V-558 2 в 1</name></offer>
-<offer id="DRT-57654" available="true"><price>1008</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57654</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Машинка для стрижки VGR V-172 з насадками для волосся, бороди та тіла</name></offer>
+<offer id="DRT-57654" available="false"><price>1008</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57654</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Машинка для стрижки VGR V-172 з насадками для волосся, бороди та тіла</name></offer>
 <offer id="DRT-57655" available="true"><price>805</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57655</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Машинка для стрижки VGR V-937 для волосся та бороди</name></offer>
 <offer id="DRT-57657" available="true"><price>875</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57657</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Машинка для стрижки VGR V-082 для волосся та бороди</name></offer>
 <offer id="DRT-57658" available="true"><price>1176</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57658</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Професійна машинка для стрижки VGR V-683 для волосся та бороди</name></offer>
