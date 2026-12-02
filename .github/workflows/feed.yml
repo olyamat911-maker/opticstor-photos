@@ -13,9 +13,15 @@ jobs:
       - run: python3 feed/build_feed.py
         env:
           DROPT_FEED_URL: ${{ secrets.DROPT_FEED_URL }}
+      - name: Pyramex (+20%)
+        continue-on-error: true
+        run: python3 feed/build_pyramex.py
+        env:
+          PYRAMEX_FEED_URL: ${{ secrets.PYRAMEX_FEED_URL }}
       - name: Commit
         run: |
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
           git add feed/prom.xml feed/new.xml feed/arts_new.txt
+          git add feed/pyramex.xml || true
           git diff --cached --quiet || (git commit -m "Оновлено фід Prom" && git push)
