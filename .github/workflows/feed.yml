@@ -18,10 +18,14 @@ jobs:
         run: python3 feed/build_pyramex.py
         env:
           PYRAMEX_FEED_URL: ${{ secrets.PYRAMEX_FEED_URL }}
+      - name: Protovar availability (fixed prices)
+        continue-on-error: true
+        run: python3 feed/build_protovar.py
       - name: Commit
         run: |
           git config user.name "feed-bot"
           git config user.email "feed-bot@users.noreply.github.com"
           git add feed/prom.xml feed/new.xml feed/arts_new.txt
           git add feed/pyramex.xml || true
+          git add feed/protovar.xml feed/protovar_state.csv || true
           git diff --cached --quiet || (git commit -m "Оновлено фід Prom" && git push)
