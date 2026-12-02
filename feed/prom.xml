@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-02 05:21">
+<yml_catalog date="2026-12-02 08:43">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -406,7 +406,7 @@
 <offer id="DRT-52884" available="true"><price>1064</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52884</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Гамак підвісний із захисною антимоскітною сіткою, 240х150 см</name></offer>
 <offer id="DRT-52886" available="true"><price>378</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52886</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Система зрошення Aqualin, 10 м • Комплект для крапельного поливу саду, городу та зволоження повітря</name></offer>
 <offer id="DRT-52888" available="true"><price>511</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52888</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Система зрошення Aqualin, 20 м • Комплект для крапельного поливу саду, городу та зволоження повітря</name></offer>
-<offer id="DRT-52890" available="true"><price>238</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52890</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Кухонна портативна мийка для склянок · Ринзер – ополіскувач келихів, кухлів, пляшок</name></offer>
+<offer id="DRT-52890" available="false"><price>238</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52890</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Кухонна портативна мийка для склянок · Ринзер – ополіскувач келихів, кухлів, пляшок</name></offer>
 <offer id="DRT-52893" available="true"><price>637</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52893</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Портативний стабілізатор AY49U для відеозйомки U-подібна ручна стабілізуюча підставка – кронштейн із тримачем камери/телефону та</name></offer>
 <offer id="DRT-51616" available="true"><price>294</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51616</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Органайзер – сушарка Collapsible Dish Rack ∙ Складна кухонна підставка для сушіння посуду</name></offer>
 <offer id="DRT-51629" available="true"><price>322</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51629</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Штатив студійний для обладнання • Підлогова стійка – тринога для камери, освітлювальних приладів, кільцевої лампи</name></offer>

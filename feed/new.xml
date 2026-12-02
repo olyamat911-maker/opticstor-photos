@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-02 05:21">
+<yml_catalog date="2026-12-02 08:43">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -18605,7 +18605,7 @@ Amazon Pro 32GB також постачається з адаптером, що 
         <keywords>система орошения aqualin, 20 м, система орошения aqualin,, купить система орошения, поливочные шланги и системы</keywords>
         <keywords_ua>система зрошення aqualin, 20 м, система зрошення aqualin,, купити система зрошення, поливальні шланги та системи</keywords_ua>
       <vendorCode>DRT-52888</vendorCode><price>511</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-52890" selling_type="r" available="true">
+<offer id="DRT-52890" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>83</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/52/52890_d02ad863d184.png</picture>
