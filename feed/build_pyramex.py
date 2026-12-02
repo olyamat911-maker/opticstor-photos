@@ -5,6 +5,7 @@
 додає до ціни націнку +20% (округлення до гривні) і прибирає старі ціни/знижки (oldprice).
 Результат: feed/pyramex.xml. Prom підтягує його раз на 4 години (тільки оновлення цін і наявності).
 """
+import re
 import os
 import sys
 import time
@@ -55,6 +56,9 @@ def main() -> None:
         new_price = int(round(price * (1 + MARKUP / 100.0)))
         avail = "true" if el.get("available") == "true" else "false"
         name = (el.findtext("name_ua") or el.findtext("name") or code).strip()
+        # Окуляри: завжди "в наявності" (відправка до 4 робочих днів). Захист слуху — статус постачальника.
+        if not re.search(r"навушник|наушник|беруш|слух", name, re.I):
+            avail = "true"
         rows.append((code, new_price, avail, name))
     if len(rows) < MIN_OFFERS:
         raise SystemExit(f"Підозріло мало позицій у фіді ({len(rows)}), файл не оновлено")
