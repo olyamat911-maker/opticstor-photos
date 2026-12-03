@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-03 20:11">
+<yml_catalog date="2026-12-03 22:53">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -217,7 +217,7 @@
 <offer id="DRT-51362" available="true"><price>1113</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51362</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Дитячий сейф - скарбничка Поліцейська машина CASH TRUCK з кодовим замком та відбитком пальця</name></offer>
 <offer id="DRT-51379" available="true"><price>231</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51379</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Головоломка – антистрес Simple Dimple IQ Ball Spinner Гра для дітей та дорослих</name></offer>
 <offer id="DRT-51382" available="true"><price>308</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51382</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Стильний настінний 3D годинник</name></offer>
-<offer id="DRT-51389" available="true"><price>1113</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51389</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Проточный водонагреватель Delimano RX-014 ∙ Бойлер – кран с LCD дисплеем ∙ Нижнее подключение ∙ Белый</name></offer>
+<offer id="DRT-51389" available="false"><price>1113</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51389</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Проточный водонагреватель Delimano RX-014 ∙ Бойлер – кран с LCD дисплеем ∙ Нижнее подключение ∙ Белый</name></offer>
 <offer id="DRT-51392" available="true"><price>1400</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51392</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Проточний водонагрівач з дисплеєм Delimano RX-016 ∙ Хромований метал</name></offer>
 <offer id="DRT-51393" available="true"><price>1386</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51393</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Проточний хромований водонагрівач Delimano RX-011 з дисплеєм</name></offer>
 <offer id="DRT-51395" available="true"><price>441</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51395</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Круглий ніж для нарізання кавуна, дині, ананаса WATERMELON CUTTER ∙ Арбузорізка ∙ Динерізка ∙</name></offer>
