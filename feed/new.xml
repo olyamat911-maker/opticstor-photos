@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-02 22:59">
+<yml_catalog date="2026-12-03 02:41">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -35378,7 +35378,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>лампа атмосферного освещения sunset red, лампа атмосферного освещения, купить лампа атмосферного, фонари, фонарики и led светильники</keywords>
         <keywords_ua>лампа атмосферного освітлення sunset red, лампа атмосферного освітлення, купити лампа атмосферного, ліхтарі, ліхтарики та led світильники</keywords_ua>
       <vendorCode>DRT-56293</vendorCode><price>210</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-56301" selling_type="u" available="true">
+<offer id="DRT-56301" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>470</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/56/56301_c211d125aa26.jpg</picture>
@@ -61009,7 +61009,7 @@ Circular Saw X-510 допомагає виконувати розпил швид
         <param name="Виробник">SEONTV</param>
         <param name="Код запчастини">57623</param>
       <vendorCode>DRT-57623</vendorCode><price>1918</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57624" selling_type="u" available="true">
+<offer id="DRT-57624" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>59</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/avtomobilnyy-kompresor-u-keysi-red-ma810-avtokompresor-12v-d-17687.jpg</picture>

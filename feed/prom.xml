@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-02 22:59">
+<yml_catalog date="2026-12-03 02:41">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -787,7 +787,7 @@
 <offer id="DRT-56284" available="true"><price>1309</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56284</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Дитячі ходунки-каталка з розвивальним центром • Каталка-ходунки 4в1 із сортером, шестернями та баскетбольним кільцем</name></offer>
 <offer id="DRT-56286" available="true"><price>336</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56286</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Обертовий органайзер для макіяжу та косметики на 360°</name></offer>
 <offer id="DRT-56293" available="true"><price>210</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56293</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Лампа атмосферного освітлення Sunset Red • LED світильник з ефектом заходу сонця</name></offer>
-<offer id="DRT-56301" available="true"><price>1603</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56301</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Автокомпресор автомобільний двопоршневий компресор • Компресор двопоршневий з набором інструментів у кейсі</name></offer>
+<offer id="DRT-56301" available="false"><price>1603</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56301</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Автокомпресор автомобільний двопоршневий компресор • Компресор двопоршневий з набором інструментів у кейсі</name></offer>
 <offer id="DRT-56311" available="true"><price>1253</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56311</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Професійна машинка для стрижки V-660 Professional Clipper Transparent Green • Акумуляторна машинка для волосся VGR V-660</name></offer>
 <offer id="DRT-51561c" available="true"><price>455</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51561c</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Термос UNIQUE UN-1011 Пляшка із нержавіючої сталі 350 мл</name></offer>
 <offer id="DRT-56325" available="true"><price>1183</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56325</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Машинка для стрижки VGR V-901 • Триммер для волос с дисплеем и 4 насадками 1600 мАч</name></offer>
@@ -1056,7 +1056,7 @@
 <offer id="DRT-57619" available="true"><price>420</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57619</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Дитяча складна москітна сітка-намет для ліжечка KAR70 45×45×90 см • Захисна антимоскітна сітка для дитячого ліжка та манежу</name></offer>
 <offer id="DRT-57621" available="true"><price>287</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57621</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Органайзер в авто на спинку водійського сидіння KAR85 45×56 см, 5 відділень, коричневий</name></offer>
 <offer id="DRT-57623" available="true"><price>1918</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57623</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Автомобільний компресор у кейсі MA608 12V для шин, човнів і матраців</name></offer>
-<offer id="DRT-57624" available="true"><price>1603</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57624</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Автомобільний компресор у кейсі RED MA810</name></offer>
+<offer id="DRT-57624" available="false"><price>1603</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57624</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Автомобільний компресор у кейсі RED MA810</name></offer>
 <offer id="DRT-57628" available="true"><price>455</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57628</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Тренажер для всього тіла REVOFLEX XTREME з 6 рівнями навантаження • Фітнес колесо для преса, рук, ніг, спини та сідниць</name></offer>
 <offer id="DRT-57629" available="true"><price>5635</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57629</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Інтерактивна м’яка іграшка з ШІ AI Smart Plush Toy</name></offer>
 <offer id="DRT-57635" available="true"><price>9163</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57635</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Ліжечко-манеж дитяче Happy Traveller Basic сіре</name></offer>
