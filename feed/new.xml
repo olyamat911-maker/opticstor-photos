@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-03 08:49">
+<yml_catalog date="2026-12-03 11:36">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -51638,7 +51638,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <param name="Виробник">Digital</param>
         <param name="Код запчастини">57270</param>
       <vendorCode>DRT-57270</vendorCode><price>11809</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57272" selling_type="u" available="true">
+<offer id="DRT-57272" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>119</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/57/57272_b53790acd2cd.png</picture>
@@ -53006,7 +53006,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>выпрямитель для волос raf r.609 с керамическим покрытием и быстрым наг, выпрямитель для волос, купить выпрямитель для, raf, плойки, утюжки, стайлеры</keywords>
         <keywords_ua>випрямляч для волосся raf r.609 з керамічним покриттям і швидким нагрі, випрямляч для волосся, купити випрямляч для, raf, плойки, праски, стайлери</keywords_ua>
       <vendorCode>DRT-57255</vendorCode><price>700</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57258" selling_type="r" available="true">
+<offer id="DRT-57258" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>62</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/57/57258_d2575e6d4748.png</picture>
@@ -80324,7 +80324,7 @@ S7 USB добре підійде тим, хто хоче отримати про
 &lt;p&gt;&lt;strong&gt;Переваги&lt;/strong&gt;&lt;/p&gt;</description_ua>
         <keywords>журнальный стол скандинавский skand-02 белый в50/ø47, журнальный стол скандинавский, купить журнальный стол, skand-02, подставки для ноутбуков</keywords>
         <keywords_ua>журнальний стіл скандинавський skand-02 білий в50/ø47, журнальний стіл скандинавський, купити журнальний стіл, skand-02, підставки для ноутбуків</keywords_ua>
-      <vendorCode>DRT-58101</vendorCode><price>903</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-58101</vendorCode><price>882</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-58103" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>159</categoryId>
