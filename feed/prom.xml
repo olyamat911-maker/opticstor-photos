@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-04 10:21">
+<yml_catalog date="2026-12-04 13:35">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -1349,9 +1349,9 @@
 <offer id="DRT-58304" available="true"><price>938</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58304</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Настільний міні вентилятор XR-6268 з регулюванням висоти • Портативний настільний вентилятор XR-6268 на 3 швидкості</name></offer>
 <offer id="DRT-58305" available="true"><price>903</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58305</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Журнальний столик 64230 коричневий з чорним низом • Кавовий приліжковий столик 40×40×60 см для вітальні та спальні</name></offer>
 <offer id="DRT-58306" available="true"><price>1113</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58306</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Складаний туристичний стілець-трансформер шезлонг зі сталевим каркасом • Кемпінгове крісло-шезлонг з підставкою для ніг і чохлом</name></offer>
-<offer id="DRT-58311" available="true"><price>3339</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58311</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Столик 26010 білий мармур 60×40 см з регулюванням висоти</name></offer>
-<offer id="DRT-58312" available="true"><price>3339</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58312</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Столик 26011 чорний 60×40 см з гідропідйомником • Регульований приліжковий комп’ютерний журнальний столик на коліщатках 58–75 см</name></offer>
-<offer id="DRT-58313" available="true"><price>3339</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58313</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Столик 26012 чорний мрамор 60×40 см з гідропідйомником</name></offer>
+<offer id="DRT-58311" available="true"><price>3248</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58311</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Столик 26010 білий мармур 60×40 см з регулюванням висоти</name></offer>
+<offer id="DRT-58312" available="true"><price>3248</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58312</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Столик 26011 чорний 60×40 см з гідропідйомником • Регульований приліжковий комп’ютерний журнальний столик на коліщатках 58–75 см</name></offer>
+<offer id="DRT-58313" available="true"><price>3248</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58313</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Столик 26012 чорний мрамор 60×40 см з гідропідйомником</name></offer>
 <offer id="DRT-58314" available="true"><price>3724</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58314</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Набір кавово-журнальних столиків 1916 білі • Шестикутні приставні столики для вітальні та спальні</name></offer>
 <offer id="DRT-58315" available="true"><price>5726</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58315</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Набір кавово-журнальних столиків 2500 сірий мармур • Інтер’єрні шестикутні столики 4 шт для вітальні та спальні</name></offer>
 <offer id="DRT-58317" available="false"><price>1309</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58317</vendorCode><quantity_in_stock>0</quantity_in_stock><name>М’яка іграшка обіймашка Кіт Батон 150 см рудий • Велика іграшка-подушка антистрес довгий кіт для сну та відпочинку</name></offer>
