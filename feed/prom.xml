@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-04 13:35">
+<yml_catalog date="2026-12-04 16:17">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -829,7 +829,6 @@
 <offer id="DRT-56588" available="true"><price>238</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56588</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Магніт на телескопічному подовжувачі з підсвіткою ∙ Телескопічний магнітний маніпулятор з LED-підсвіткою</name></offer>
 <offer id="DRT-56613" available="true"><price>238</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56613</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Алюмінієва дошка для розморожування продуктів 23×16,5 см ∙ Дошка для швидкого розморожування їжі 23×16,5 см</name></offer>
 <offer id="DRT-56629" available="true"><price>1043</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56629</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Тример VGR V-073 акумуляторний для бороди та волосся ∙ Акумуляторна машинка для стрижки від USB + 4 насадки VGR V-073</name></offer>
-<offer id="DRT-56631" available="true"><price>2142</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56631</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Універсальний наддиванний на колісах столик 64200 — мобільність і комфорт в одному</name></offer>
 <offer id="DRT-56632" available="true"><price>2023</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56632</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Простора металева клітка для папуг і канарок 82×37×37 см ∙ Клітка для птахів KP-82 на коліщатках</name></offer>
 <offer id="DRT-53116" available="true"><price>259</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-53116</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Алюмінієва дошка для розморожування продуктів 29,5×20 см ∙ Дошка для швидкого розморожування їжі 29,5×20 см</name></offer>
 <offer id="DRT-53117" available="true"><price>273</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-53117</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Алюмінієва дошка для розморожування продуктів 35,5×20 см ∙ Дошка для швидкого розморожування їжі 35,5×20 см</name></offer>
