@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-03 22:53">
+<yml_catalog date="2026-12-04 02:33">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -100,7 +100,7 @@
 <offer id="DRT-81017" available="true"><price>308</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-81017</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Портативні лампочки Studio Glow ∙ Лампи для підсвічування дзеркала, селфі та макіяжу</name></offer>
 <offer id="DRT-81018" available="true"><price>1477</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-81018</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Домашній апарат для приготування арахісової олії / пасти Електричний портативний подрібнювач горіхів</name></offer>
 <offer id="DRT-60443" available="false"><price>336</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-60443</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Дошка - планшет Малюй Світлом A4 ∙ Художній набір для малювання та створення малюнків, що світяться в темряві, 30*21 см</name></offer>
-<offer id="DRT-60446" available="false"><price>434</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-60446</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Дошка - планшет Малюй Светом A3 ∙ Художній набір для малювання та створення малюнків, що світяться в темряві, 33*45 см</name></offer>
+<offer id="DRT-60446" available="true"><price>434</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-60446</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Дошка - планшет Малюй Светом A3 ∙ Художній набір для малювання та створення малюнків, що світяться в темряві, 33*45 см</name></offer>
 <offer id="DRT-11414" available="true"><price>406</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-11414</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Машинка для стрижки волосся Gemei GM-6042 акумуляторна з регулятором довжини стрижки</name></offer>
 <offer id="DRT-12636" available="true"><price>301</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-12636</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Автомобільний FM модулятор трансмітер H13BT Bluetooth microSD AUX USB</name></offer>
 <offer id="DRT-13734" available="true"><price>721</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-13734</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Дитячий сейф - скарбничка Number Bank з кодовим замком та купюроприймачем</name></offer>

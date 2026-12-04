@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-03 22:53">
+<yml_catalog date="2026-12-04 02:33">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -3909,7 +3909,7 @@ USB кабель&lt;br&gt;
         <keywords>доска - планшет рисуй светом a4, доска планшет рисуй, купить доска планшет, планшеты и доски для рисования</keywords>
         <keywords_ua>дошка - планшет малюй світлом a4, дошка планшет малюй, купити дошка планшет, планшети та дошки для малювання</keywords_ua>
       <vendorCode>DRT-60443</vendorCode><price>336</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-60446" selling_type="r" available="false">
+<offer id="DRT-60446" selling_type="r" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>264</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/60/60446_0ab96367cb74.jpeg</picture>
