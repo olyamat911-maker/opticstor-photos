@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-05 07:29">
+<yml_catalog date="2026-12-05 10:08">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -1044,7 +1044,7 @@ SW2: 8,8-12,3 МГц&lt;br&gt;
         <keywords>набор кухонных ножей mibacle blade чудо-ножи, 12 предметов, набор кухонных ножей, купить набор кухонных, tv-shop</keywords>
         <keywords_ua>набір кухонних ножів mibacle blade диво-ножі, 12 предметів, набір кухонних ножів, купити набір кухонних, tv-shop</keywords_ua>
       <vendorCode>DRT-50051</vendorCode><price>735</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-64005" selling_type="r" available="true">
+<offer id="DRT-64005" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>87</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/64/64005_543092f190b4.jpeg</picture>
@@ -1106,7 +1106,7 @@ USB-кабель або 4 батареї ААА (в комплект не вхо
 - картонна упаковка.&lt;/p&gt;</description_ua>
         <keywords>ночник - проектор звездное небо star master dream вращение 360° белый, ночник проектор звездное, купить ночник проектор, tv-shop</keywords>
         <keywords_ua>нічник - проектор зіркове небо star master dream обертання 360° біле +, нічник проектор зіркове, купити нічник проектор, tv-shop</keywords_ua>
-      <vendorCode>DRT-64005</vendorCode><price>322</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-64005</vendorCode><price>364</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-45289" selling_type="r" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>68</categoryId>
@@ -28917,7 +28917,7 @@ USB-виходи: 2 порти (5V/2A)&lt;/p&gt; &lt;p&gt;Комплектаці
         <keywords>вентилятор ручной arctic cold pocket chill, вентилятор ручной arctic, купить вентилятор ручной, вентиляторы</keywords>
         <keywords_ua>ручний вентилятор arctic cold pocket chill, ручний вентилятор arctic, купити ручний вентилятор, вентилятори</keywords_ua>
       <vendorCode>DRT-55509</vendorCode><price>483</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-55520" selling_type="u" available="true">
+<offer id="DRT-55520" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>470</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/55/55520_cd1c7a0f0103.jpg</picture>
@@ -34691,7 +34691,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>лампа с датчиком движения 3 режима освещения для сада solar wall lamp, лампа датчиком движения, купить лампа датчиком, kt-888, фонари, фонарики и led светильники</keywords>
         <keywords_ua>лампа з датчиком руху 3 режими освітлення для саду solar wall lamp kt-, лампа датчиком руху, купити лампа датчиком, kt-888, ліхтарі, ліхтарики та led світильники</keywords_ua>
       <vendorCode>DRT-56154</vendorCode><price>294</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-56200" selling_type="u" available="true">
+<offer id="DRT-56200" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>123</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/56/56200_894bee88a383.jpg</picture>
@@ -49647,7 +49647,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>клавиатура no logo keyboard/air mouse g 20 беспроводная с мышкой, клавиатура logo keyboard/air, купить клавиатура logo, g 20, мыши и клавиатуры</keywords>
         <keywords_ua>клавіатура no logo keyboard/air mouse g 20 бездротова з мишкою, клавіатура logo keyboard/air, купити клавіатура logo, g 20, миші та клавіатури</keywords_ua>
       <vendorCode>DRT-57173</vendorCode><price>658</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57174" selling_type="r" available="true">
+<offer id="DRT-57174" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>207</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/57/57174_de8365e9a116.png</picture>
@@ -88444,7 +88444,7 @@ S7 USB добре підійде тим, хто хоче отримати про
         <keywords>настольный мини вентилятор xr-6268 с регулировкой высоты, настольный мини вентилятор, купить настольный мини, xr-6268, вентиляторы</keywords>
         <keywords_ua>настільний міні вентилятор xr-6268 з регулюванням висоти, настільний міні вентилятор, купити настільний міні, xr-6268, вентилятори</keywords_ua>
       <vendorCode>DRT-58304</vendorCode><price>938</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-58305" selling_type="u" available="true">
+<offer id="DRT-58305" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>447</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/zhurnalnyy-stolyk-64230-korychnevyy-z-chornym-nyzom-kavovyy-18373.jpg</picture>
