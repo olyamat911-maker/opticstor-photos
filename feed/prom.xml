@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-05 10:08">
+<yml_catalog date="2026-12-05 13:20">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -183,7 +183,7 @@
 <offer id="DRT-63026" available="true"><price>2023</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-63026</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Розкладний стіл - валіза з 4 стільцями Folding Table для пікніка, риболовлі, дачі, 120х60 см</name></offer>
 <offer id="DRT-12389" available="true"><price>322</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-12389</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Годинник - метеостанція HTC-1 3 в 1 Гігрометр + Вологомір, Великі цифри</name></offer>
 <offer id="DRT-79091" available="true"><price>406</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-79091</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Ручний соковитискач - прес для фруктів та цитрусових Hand Juicer металевий із затискачем</name></offer>
-<offer id="DRT-35300" available="true"><price>651</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-35300</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Кутова полиця для ванної кімнати розсувна Multi Corner Shelf GY-188</name></offer>
+<offer id="DRT-35300" available="true"><price>574</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-35300</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Кутова полиця для ванної кімнати розсувна Multi Corner Shelf GY-188</name></offer>
 <offer id="DRT-61303" available="true"><price>322</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-61303</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Машинка з кульками Повітряні гонки Pumping Car Multy Дитяча інтерактивна гра</name></offer>
 <offer id="DRT-13802" available="true"><price>308</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-13802</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Набір двосторонніх художніх маркерів для скетчингу 36 шт. / Маркери для малювання на папері Sketch Marker Touch Raven</name></offer>
 <offer id="DRT-60619" available="true"><price>273</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-60619</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Набір маркерів для малювання та скетчінгу на спиртовій основі Touch 24 шт. Скетч маркери для творчості</name></offer>
@@ -468,7 +468,7 @@
 <offer id="DRT-46230" available="true"><price>742</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-46230</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Автомобільний відеореєстратор DVR G30 ∙ Автореєстратор з мікрофоном</name></offer>
 <offer id="DRT-50086" available="true"><price>371</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-50086</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Камера заднього виду A-101 LED Універсальна автомобільна камера відеоспостереження для реєстратора</name></offer>
 <offer id="DRT-52899" available="true"><price>1085</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52899</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Кухонний набір ножів та аксесуарів Kitchenware Set, 20 предметів ∙ Інструменти для кухні з підставкою та обробною дошкою</name></offer>
-<offer id="DRT-52900" available="true"><price>833</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52900</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Тачка на коліщатках, 95 см · Сумка - візок</name></offer>
+<offer id="DRT-52900" available="false"><price>833</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52900</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Тачка на коліщатках, 95 см · Сумка - візок</name></offer>
 <offer id="DRT-52901" available="true"><price>266</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52901</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Багатофункціональний набір для чищення електроніки та гаджетів 7 в 1 Щітка для очищення клавіатури, навушників, монітора</name></offer>
 <offer id="DRT-52905" available="true"><price>651</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52905</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Автоматична напувалка - фонтанчик для тварин, 3 л · USB живлення</name></offer>
 <offer id="DRT-52093" available="true"><price>238</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52093</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Портативна міні швабра Mini Mop з автоматичним віджиманням · Універсальна багатофункціональна складана швабра</name></offer>

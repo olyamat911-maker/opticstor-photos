@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-05 10:08">
+<yml_catalog date="2026-12-05 13:20">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -8413,7 +8413,7 @@ https://www.youtube.com/watch?v=nenvx9ksiHY&lt;/p&gt; &lt;p&gt;Діапазон 
 картонна коробка (26 x 86.5 x 6.5 см)&lt;/p&gt;</description_ua>
         <keywords>угловая полка для ванной комнаты раздвижная multi corner shelf gy-188, угловая полка для, купить угловая полка, gy-188, полки и этажерки</keywords>
         <keywords_ua>кутова полиця для ванної кімнати розсувна multi corner shelf gy-188, кутова полиця для, купити кутова полиця, gy-188, полиці та етажерки</keywords_ua>
-      <vendorCode>DRT-35300</vendorCode><price>651</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-35300</vendorCode><price>574</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-61303" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>105</categoryId>
@@ -21531,7 +21531,7 @@ Cтрана производитель: Китай&lt;br&gt;
         <keywords>кухонный набор ножей и аксессуаров kitchenware set, 20 предметов, кухонный набор ножей, купить кухонный набор, кухонные аксессуары</keywords>
         <keywords_ua>кухонний набір ножів та аксесуарів kitchenware set, 20 предметів, кухонний набір ножів, купити кухонний набір, кухонні аксесуари</keywords_ua>
       <vendorCode>DRT-52899</vendorCode><price>1085</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-52900" selling_type="u" available="true">
+<offer id="DRT-52900" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>441</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/52/52900_53cdd29c3903.jpeg</picture>
