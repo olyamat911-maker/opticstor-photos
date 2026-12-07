@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-07 04:31">
+<yml_catalog date="2026-12-07 07:52">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -792,7 +792,7 @@
 <offer id="DRT-51561c" available="true"><price>455</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51561c</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Термос UNIQUE UN-1011 Пляшка із нержавіючої сталі 350 мл</name></offer>
 <offer id="DRT-56325" available="true"><price>1183</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56325</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Машинка для стрижки VGR V-901 • Триммер для волос с дисплеем и 4 насадками 1600 мАч</name></offer>
 <offer id="DRT-56326" available="true"><price>406</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56326</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Бутилка для води 2л з соломинкою та ручкою • Пластикова бутилка для води на 2 літри з соломинкою та ручкою</name></offer>
-<offer id="DRT-56334" available="true"><price>294</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56334</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Настільна лампа нічник Rose Diamond з пультом • Лампа нічник настільна акумуляторна Роза з RGB з пультом та RGB підсвіткою</name></offer>
+<offer id="DRT-56334" available="true"><price>322</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56334</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Настільна лампа нічник Rose Diamond з пультом • Лампа нічник настільна акумуляторна Роза з RGB з пультом та RGB підсвіткою</name></offer>
 <offer id="DRT-56338" available="true"><price>252</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56338</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Самоклеюча плівка Supretto Мармур ∙ Самоклейка для поверхонь, 300x60 см</name></offer>
 <offer id="DRT-56324" available="true"><price>805</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56324</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Надувна ванночка дитяча Intime Baby Bath Tub • Портативна складна надувна ванна для немовлят та дітей до 4 років</name></offer>
 <offer id="DRT-56359" available="true"><price>560</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56359</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Садовий світильник у вигляді лійки на сонячній батареї • Сонячний садовий світильник-лійка з багатокольоровим підсвічуванням</name></offer>
