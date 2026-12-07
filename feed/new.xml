@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-07 07:52">
+<yml_catalog date="2026-12-07 10:35">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -22715,7 +22715,7 @@ Baby Shower Cap - Регулируемый козырек для мытья го
         <keywords>детский триммер для ногтей 6 в 1 маникюрный набор для детей и взрослых, детский триммер для, купить детский триммер, товары для детей</keywords>
         <keywords_ua>дитячий триммер для нігтів 6 в 1 манікюрний набір для дітей та доросли, дитячий триммер для, купити дитячий триммер, товари для дітей</keywords_ua>
       <vendorCode>DRT-52533</vendorCode><price>294</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-54006" selling_type="u" available="true">
+<offer id="DRT-54006" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>68</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/54/54006_ccbed72d2735.png</picture>
@@ -79972,7 +79972,7 @@ S7 USB добре підійде тим, хто хоче отримати про
         <keywords>барбер-набор для стрижки and km-8567 черный, барбер-набор для стрижки, купить барбер-набор для, km-8567, машинки для стрижки волос, триммеры</keywords>
         <keywords_ua>барбер-набір для стрижки and km-8567 чорний, барбер-набір для стрижки, купити барбер-набір для, km-8567, машинки для стрижки волосся, тримери</keywords_ua>
       <vendorCode>DRT-58091</vendorCode><price>6713</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-58092" selling_type="u" available="true">
+<offer id="DRT-58092" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>159</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/nabir-turystychnoho-posudu-dlya-kempinhu-5552-siryy-kastruly-18162.jpg</picture>

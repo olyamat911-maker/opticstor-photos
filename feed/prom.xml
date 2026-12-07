@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-07 07:52">
+<yml_catalog date="2026-12-07 10:35">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -509,7 +509,7 @@
 <offer id="DRT-54001" available="true"><price>399</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-54001</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Туалетний йоржик Toilet brush з вигнутою щіткою для важкодоступних місць · Щітка чистяча для унітазу</name></offer>
 <offer id="DRT-54003" available="true"><price>210</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-54003</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Змінна трикутна насадка для швабри Triangle MOP / Запаска з мікрофібри</name></offer>
 <offer id="DRT-52533" available="true"><price>294</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52533</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Дитячий триммер для нігтів 6 в 1 Манікюрний набір для дітей та дорослих з насадками для шліфування та полірування в комплекті</name></offer>
-<offer id="DRT-54006" available="true"><price>749</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-54006</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Чохли для зберігання шин та коліс DT-513  ∙ Комплект чохлів для автомобіля R18</name></offer>
+<offer id="DRT-54006" available="false"><price>749</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-54006</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Чохли для зберігання шин та коліс DT-513  ∙ Комплект чохлів для автомобіля R18</name></offer>
 <offer id="DRT-54013" available="true"><price>238</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-54013</vendorCode><quantity_in_stock>1</quantity_in_stock><name>М'який чохол на сидіння унітазу · Туалетна накладка – подушка для кришки</name></offer>
 <offer id="DRT-54015" available="true"><price>350</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-54015</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Водозберігальна насадка SHOWER HEAD на кухонний кран з широкою лійкою – розпилювачем та обертанням 360° · 4 режими струменя</name></offer>
 <offer id="DRT-52135" available="true"><price>749</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52135</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Smart Light Sound Machine BT-3401 RGB Лампа – док-станція з бездротовою зарядкою смарфону, вбудованою музичною Bluetooth</name></offer>
@@ -1255,7 +1255,7 @@
 <offer id="DRT-58088" available="true"><price>1050</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58088</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Тример для бороди та вусів AND KM-T72 чорний</name></offer>
 <offer id="DRT-58090" available="true"><price>2940</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58090</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Барбер-набір для стрижки KM-8531 чорний</name></offer>
 <offer id="DRT-58091" available="true"><price>6713</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58091</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Барбер-набір для стрижки AND KM-8567 чорний</name></offer>
-<offer id="DRT-58092" available="true"><price>1022</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58092</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Набір туристичного посуду для кемпінгу 5552 сірий</name></offer>
+<offer id="DRT-58092" available="false"><price>1022</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58092</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Набір туристичного посуду для кемпінгу 5552 сірий</name></offer>
 <offer id="DRT-58100" available="true"><price>903</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58100</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Журнальний стіл Скандинавський SKAND-01 чорний В50/Ø47</name></offer>
 <offer id="DRT-58101" available="true"><price>882</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58101</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Журнальний стіл Скандинавський SKAND-02 білий В50/Ø47</name></offer>
 <offer id="DRT-58103" available="true"><price>3437</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-58103</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Садовий зонт 2.7 м HY-2.7 бежевий з підйомною ручкою • Вулична парасоля від сонця для дачі, тераси, саду, пляжу та зони відпочинку</name></offer>
