@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-08 04:22">
+<yml_catalog date="2026-12-08 07:37">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -349,7 +349,7 @@
 <offer id="DRT-52656" available="true"><price>889</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52656</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Лазерний далекомір TEST DISTANCE 3007 ∙ Ультразвукова будівельна рулетка – лінійка із вбудованим термометром</name></offer>
 <offer id="DRT-52662" available="true"><price>441</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52662</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Клейовий пістолет XUNLEI XL-F60 ∙ Термопістолет для клею, 11,5мм</name></offer>
 <offer id="DRT-52667" available="true"><price>665</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52667</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Туристичний набір виживання 10 в 1 у похідному кейсі</name></offer>
-<offer id="DRT-52668" available="true"><price>462</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52668</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Підвісна лежанка - гамак для котів Window Mounted Cat Bed</name></offer>
+<offer id="DRT-52668" available="false"><price>462</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52668</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Підвісна лежанка - гамак для котів Window Mounted Cat Bed</name></offer>
 <offer id="DRT-52666" available="true"><price>658</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52666</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Карта пам'яті Micro SDHC 16GB Amazon pro microSD Мікро СД картка з адаптером</name></offer>
 <offer id="DRT-11836" available="true"><price>854</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-11836</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Карта пам'яті Micro SDHC 32GB Amazon pro microSD Мікро СД картка з адаптером</name></offer>
 <offer id="DRT-52150" available="true"><price>322</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52150</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Кухонний органайзер на раковину kitchen Shelf Sink tidy, Зелений</name></offer>
@@ -693,7 +693,7 @@
 <offer id="DRT-55560" available="true"><price>945</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55560</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Гамак з москітною сіткою 220×120 см • Туристичний підвісний гамак-кокон для кемпінгу та походів</name></offer>
 <offer id="DRT-55573" available="true"><price>3962</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55573</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Інтелектуальний робот мийник вікон і вертикальних поверхонь RMO 9001 • Автоматичний очищувач скла</name></offer>
 <offer id="DRT-55595" available="true"><price>994</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55595</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Шкільний рюкзак для дівчинки Принцеса 43х20х31 см • Яскравий рожевий портфель до школи NA 3</name></offer>
-<offer id="DRT-55608" available="true"><price>287</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55608</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Брелок Стіч Labubu 15 см Eat Something Before Sleep • Колекційна фігурка-аксесуар Stitch Лабубу на рюкзак і ключі</name></offer>
+<offer id="DRT-55608" available="false"><price>287</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55608</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Брелок Стіч Labubu 15 см Eat Something Before Sleep • Колекційна фігурка-аксесуар Stitch Лабубу на рюкзак і ключі</name></offer>
 <offer id="DRT-55620" available="true"><price>798</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55620</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Вакуумний масажер Cupping Massager з інфрачервоним підігрівом • Електричний антицелюлітний масажер гуаша для тіла та спини</name></offer>
 <offer id="DRT-55659" available="true"><price>238</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55659</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Бездротова скакалка Ocon для фітнесу та кардіотренувань • Ocon — бездротова фітнес-скакалка для кардіо та активного способу життя</name></offer>
 <offer id="DRT-55668" available="true"><price>1253</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55668</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Скляний подрібнювач Hoffmans HM-8843 • 2 л 1200Вт універсальний кухонний чоппер</name></offer>

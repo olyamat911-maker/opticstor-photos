@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-08 04:22">
+<yml_catalog date="2026-12-08 07:37">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -16273,7 +16273,7 @@ Finishing Touch Flawless Cleanse має сотні напрочуд м'яких 
         <keywords>туристический набор выживания 10 в 1 в походном кейсе, туристический набор выживания, купить туристический набор, аксесуары для туризма и спорта</keywords>
         <keywords_ua>туристичний набір виживання 10 в 1 у похідному кейсі, туристичний набір виживання, купити туристичний набір, аксесуари для туризму та спорту</keywords_ua>
       <vendorCode>DRT-52667</vendorCode><price>665</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-52668" selling_type="u" available="true">
+<offer id="DRT-52668" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>163</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/52/52668_cfe8f8ae770b.png</picture>
@@ -29854,7 +29854,7 @@ USB-виходи: 2 порти (5V/2A)&lt;/p&gt; &lt;p&gt;Комплектаці
         <keywords>школьный рюкзак для девочки принцесса 43х20х31 см, школьный рюкзак для, купить школьный рюкзак, рюкзаки, сумки, портмоне</keywords>
         <keywords_ua>шкільний рюкзак для дівчинки принцеса 43х20х31 см, шкільний рюкзак для, купити шкільний рюкзак, рюкзаки, сумки, портмоне</keywords_ua>
       <vendorCode>DRT-55595</vendorCode><price>994</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-55608" selling_type="u" available="true">
+<offer id="DRT-55608" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>103</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/55/55608_8566c69ad57e.png</picture>
