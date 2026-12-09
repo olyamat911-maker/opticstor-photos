@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-09 13:56">
+<yml_catalog date="2026-12-09 16:56">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -23332,7 +23332,7 @@ Baby Shower Cap - Регулируемый козырек для мытья го
         <keywords>набор термобумаги для печати портативного принтера, 5 рулонов, набор термобумаги для, купить набор термобумаги, развитие и творчество</keywords>
         <keywords_ua>набір термопаперу для друку портативного принтера, 5 рулонів, набір термопаперу для, купити набір термопаперу, розвиток і творчість</keywords_ua>
       <vendorCode>DRT-52070</vendorCode><price>238</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-52071" selling_type="u" available="true">
+<offer id="DRT-52071" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>457</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/%D0%B1%D0%B5%D0%B6%20%282%29.jpg</picture>
@@ -74890,7 +74890,7 @@ S7 USB добре підійде тим, хто хоче отримати про
         <keywords>интерактивная кормушка-игрушка ly-1072 для собак, интерактивная кормушка-игрушка ly-1072, купить интерактивная кормушка-игрушка, ly-1072, товары для животных</keywords>
         <keywords_ua>інтерактивна годівниця-іграшка ly-1072 для собак, інтерактивна годівниця-іграшка ly-1072, купити інтерактивна годівниця-іграшка, ly-1072, товари для тварин</keywords_ua>
       <vendorCode>DRT-57976</vendorCode><price>336</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57977" selling_type="u" available="true">
+<offer id="DRT-57977" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>169</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/svitlo-blohera-led-lamp-pl-26-kiltseva-led-lampa-dlya-foto-v-18043.jpg</picture>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-09 13:56">
+<yml_catalog date="2026-12-09 16:56">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -528,7 +528,7 @@
 <offer id="DRT-55552" available="true"><price>322</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55552</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Бездротовий петличний мікрофон К8 Type-C · Петлічка для блогерів</name></offer>
 <offer id="DRT-52066" available="true"><price>903</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52066</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Автоматична напувалка з фонтанчиком Snail Pet USB для домашніх тварин</name></offer>
 <offer id="DRT-52070" available="true"><price>238</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52070</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Набір термопаперу для друку портативного принтера, 5 рулонів · Папір для дитячого термопринтера</name></offer>
-<offer id="DRT-52071" available="true"><price>525</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52071</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Складаний столик для ноутбука KAR321 50×30×25 см</name></offer>
+<offer id="DRT-52071" available="false"><price>525</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52071</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Складаний столик для ноутбука KAR321 50×30×25 см</name></offer>
 <offer id="DRT-52752" available="true"><price>637</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52752</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Дитяча зубна щітка U-shaped electric toothbrush ∙ Електрична ультразвукова силіконова щітка – капа для дітей</name></offer>
 <offer id="DRT-11658" available="true"><price>336</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-11658</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Автоматичний млин для спецій · Електрична спецівниця – подрібнювач солі, перцю на батарейках</name></offer>
 <offer id="DRT-52080" available="true"><price>217</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52080</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Органайзер для приладової панелі авто · Антиковзкий липкий килимок для мобільного телефону та аксесуарів</name></offer>
@@ -1196,7 +1196,7 @@
 <offer id="DRT-57974" available="true"><price>308</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57974</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Дитячий автоматичний пістолет для мильних бульбашок Toy Bubble Gun</name></offer>
 <offer id="DRT-57975" available="true"><price>777</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57975</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Автоматичний двосторонній висувний повідець для собак AND 5374 • Повідець-рулетка для прогулянки з двома улюбленцями</name></offer>
 <offer id="DRT-57976" available="true"><price>336</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57976</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Інтерактивна годівниця-іграшка LY-1072 для собак</name></offer>
-<offer id="DRT-57977" available="true"><price>490</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57977</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Світло блогера LED LAMP PL-26 • Кільцева LED-лампа для фото, відео, макіяжу, стримів і зйомки контенту</name></offer>
+<offer id="DRT-57977" available="false"><price>490</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57977</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Світло блогера LED LAMP PL-26 • Кільцева LED-лампа для фото, відео, макіяжу, стримів і зйомки контенту</name></offer>
 <offer id="DRT-57980" available="true"><price>2653</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57980</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Тример для волосся VGR V-307 червоний</name></offer>
 <offer id="DRT-57981" available="true"><price>2653</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57981</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Тример для волосся VGR V-307 бірюза • Акумуляторна машинка для стрижки, шейвер Hair Clippers V-307 для бороди, вусів та окантовки</name></offer>
 <offer id="DRT-57985" available="true"><price>455</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57985</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Тример для волосся VGR V-375 • Акумуляторна машинка для стрижки Hair Clippers V-375, шейвер для бороди, вусів та окантовки</name></offer>
