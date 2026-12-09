@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-09 19:21">
+<yml_catalog date="2026-12-09 22:27">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -505,7 +505,7 @@
 <offer id="DRT-52602" available="true"><price>385</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52602</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Пластиковий водонепроникний бокс - тримач туалетного паперу та серветок Tissue Box з поличкою для ванної кімнати</name></offer>
 <offer id="DRT-11822" available="true"><price>364</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-11822</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Органайзер – мішок для зберігання Classic Clothes Storage · Складаний кошик для білизни та одягу з кришкою та ручками</name></offer>
 <offer id="DRT-52608" available="true"><price>182</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52608</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Дитячий регульований козирок для миття голови та стрижки Baby Shower Cap · Захисна шапочка для купання дитини</name></offer>
-<offer id="DRT-52955" available="false"><price>371</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52955</vendorCode><quantity_in_stock>0</quantity_in_stock><name>М'яка іграшка - обіймашка Кіт Батон · Подушка антистрес, 50 ​​см</name></offer>
+<offer id="DRT-52955" available="true"><price>455</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52955</vendorCode><quantity_in_stock>1</quantity_in_stock><name>М'яка іграшка - обіймашка Кіт Батон · Подушка антистрес, 50 ​​см</name></offer>
 <offer id="DRT-54001" available="true"><price>399</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-54001</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Туалетний йоржик Toilet brush з вигнутою щіткою для важкодоступних місць · Щітка чистяча для унітазу</name></offer>
 <offer id="DRT-54003" available="true"><price>210</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-54003</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Змінна трикутна насадка для швабри Triangle MOP / Запаска з мікрофібри</name></offer>
 <offer id="DRT-52533" available="true"><price>294</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52533</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Дитячий триммер для нігтів 6 в 1 Манікюрний набір для дітей та дорослих з насадками для шліфування та полірування в комплекті</name></offer>

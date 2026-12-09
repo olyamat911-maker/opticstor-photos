@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-09 19:21">
+<yml_catalog date="2026-12-09 22:27">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -22616,7 +22616,7 @@ Baby Shower Cap - Регулируемый козырек для мытья го
         <keywords>детский регулируемый козырек для мытья головы и стрижки baby shower ca, детский регулируемый козырек, купить детский регулируемый, товары для детей</keywords>
         <keywords_ua>дитячий регульований козирок для миття голови та стрижки baby shower c, дитячий регульований козирок, купити дитячий регульований, товари для дітей</keywords_ua>
       <vendorCode>DRT-52608</vendorCode><price>182</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-52955" selling_type="u" available="false">
+<offer id="DRT-52955" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>103</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/52/52955_8d49d35b855a.png</picture>
@@ -22641,7 +22641,7 @@ Baby Shower Cap - Регулируемый козырек для мытья го
  &lt;/p&gt;</description_ua>
         <keywords>мягкая игрушка – обнимашка кот батон, мягкая игрушка обнимашка, купить мягкая игрушка, товары для детей</keywords>
         <keywords_ua>мяка іграшка - обіймашка кіт батон, мяка іграшка обіймашка, купити мяка іграшка, товари для дітей</keywords_ua>
-      <vendorCode>DRT-52955</vendorCode><price>371</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-52955</vendorCode><price>455</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-54001" selling_type="r" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>97</categoryId>
