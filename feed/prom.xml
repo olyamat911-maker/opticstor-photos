@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-10 08:15">
+<yml_catalog date="2026-12-10 10:55">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -674,7 +674,7 @@
 <offer id="DRT-55497" available="true"><price>2142</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55497</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Електричний підлоговий вентилятор Midsummer з пультом, таймером до 8 годин і 5 режимами обдуву</name></offer>
 <offer id="DRT-55498" available="true"><price>707</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55498</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Гнучкий поливальний шланг Garden Hose 10 м • Розтяжний шланг для саду, городу та дачі з універсальним підключенням</name></offer>
 <offer id="DRT-55501" available="true"><price>315</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55501</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Інтерактивна іграшка-годувальниця для собак і котів LY-732</name></offer>
-<offer id="DRT-55503" available="true"><price>602</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55503</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Електричний міні-шуроповерт 47 в 1 у кейсі LY-83 • Кутова акумуляторна викрутка з LED-підсвіткою та набором бітів</name></offer>
+<offer id="DRT-55503" available="false"><price>602</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55503</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Електричний міні-шуроповерт 47 в 1 у кейсі LY-83 • Кутова акумуляторна викрутка з LED-підсвіткою та набором бітів</name></offer>
 <offer id="DRT-55505" available="true"><price>273</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55505</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Безворсові багаторазові серветки в рулоні 25×25 см • 50 листів для прибирання кухні, ванної та скляних поверхонь</name></offer>
 <offer id="DRT-55508" available="true"><price>1155</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55508</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Дитячий ігровий намет-будиночок із металевим каркасом • Просторий замок для ігор вдома та на вулиці</name></offer>
 <offer id="DRT-55509" available="true"><price>483</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-55509</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Ручний вентилятор ARCTIC COLD Pocket Chill • Портативний міні-вентилятор з LED-підсвіткою та USB-зарядкою</name></offer>
