@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-10 05:00">
+<yml_catalog date="2026-12-10 08:15">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -353,7 +353,7 @@
 <offer id="DRT-52666" available="true"><price>658</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52666</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Карта пам'яті Micro SDHC 16GB Amazon pro microSD Мікро СД картка з адаптером</name></offer>
 <offer id="DRT-11836" available="true"><price>854</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-11836</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Карта пам'яті Micro SDHC 32GB Amazon pro microSD Мікро СД картка з адаптером</name></offer>
 <offer id="DRT-52150" available="true"><price>322</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52150</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Кухонний органайзер на раковину kitchen Shelf Sink tidy, Зелений</name></offer>
-<offer id="DRT-52202" available="true"><price>350</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52202</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Літаюча куля Flynova PRO Спіннер - бумеранг з LED підсвіткою</name></offer>
+<offer id="DRT-52202" available="false"><price>350</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52202</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Літаюча куля Flynova PRO Спіннер - бумеранг з LED підсвіткою</name></offer>
 <offer id="DRT-52228" available="true"><price>273</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52228</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Комплект для ремонту лобового скла Windshield ∙ Ремкомплект для видалення сколів та тріщин скла</name></offer>
 <offer id="DRT-52230" available="true"><price>434</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52230</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Набір блогера Professional Live Stream Кільцева світлодіодна LED лампа – кільце з гнучким тримачем телефону • Тепле/холодне світло</name></offer>
 <offer id="DRT-52603" available="true"><price>476</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-52603</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Настільна світлодіодна гнучка LED лампа з утримувачем телефону ∙ Кільцева USB лампа – світильник ∙ Тепле / холодне світло</name></offer>

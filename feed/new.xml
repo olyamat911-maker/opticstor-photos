@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-10 05:00">
+<yml_catalog date="2026-12-10 08:15">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -16414,7 +16414,7 @@ Amazon Pro 32GB також постачається з адаптером, що 
         <keywords>кухонный органайзер на раковину kitchen shelf sink tidy, зеленый, кухонный органайзер раковину, купить кухонный органайзер, кухонные аксессуары</keywords>
         <keywords_ua>кухонний органайзер на раковину kitchen shelf sink tidy, зелений, кухонний органайзер раковину, купити кухонний органайзер, кухонні аксесуари</keywords_ua>
       <vendorCode>DRT-52150</vendorCode><price>322</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-52202" selling_type="u" available="true">
+<offer id="DRT-52202" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>105</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/52/52202_73cf2e563739.jpeg</picture>
