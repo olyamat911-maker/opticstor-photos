@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-12 02:30">
+<yml_catalog date="2026-12-12 18:17">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -1908,7 +1908,7 @@ JBL Charge 2+ незамінна річ у компанії з друзями а
         <param name="Виробник">Digital</param>
         <param name="Код запчастини">12076/00</param>
       <vendorCode>DRT-12076/00</vendorCode><price>8015</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-30038" selling_type="r" available="true">
+<offer id="DRT-30038" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>87</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/30/30038_182e06cb68eb.jpeg</picture>
@@ -1935,7 +1935,7 @@ JBL Charge 2+ незамінна річ у компанії з друзями а
 Заводська упаковка&lt;/p&gt;</description_ua>
         <keywords>ортопедический корсет back pain need help для поддержки спины и коррек, ортопедический корсет back, купить ортопедический корсет, tv-shop</keywords>
         <keywords_ua>ортопедичний корсет back pain need help для підтримки спини та корекці, ортопедичний корсет back, купити ортопедичний корсет, tv-shop</keywords_ua>
-      <vendorCode>DRT-30038</vendorCode><price>238</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-30038</vendorCode><price>273</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-50097" selling_type="r" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>163</categoryId>
@@ -2382,7 +2382,7 @@ Chopper 2 в 1 будет служить кухонной доской для н
         <keywords>овощерезка - мультислайсер с корзиной 9 в 1 wet basket vegetable cutte, овощерезка мультислайсер корзиной, купить овощерезка мультислайсер, миксеры, блендеры, кухонные комбайны</keywords>
         <keywords_ua>овочерізка - мультислайсер з кошиком 9 в 1 wet basket vegetable cutter, овочерізка мультислайсер кошиком, купити овочерізка мультислайсер, міксери, блендери, кухонні комбайни</keywords_ua>
       <vendorCode>DRT-62005</vendorCode><price>406</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-50607" selling_type="r" available="true">
+<offer id="DRT-50607" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>89</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/50/50607_52a53dd8d2e4.jpg</picture>
@@ -4032,7 +4032,7 @@ LCD екран&lt;br&gt;
         <keywords>детский сейф - копилка number bank с кодовым замком и купюроприемником, детский сейф копилка, купить детский сейф, детские копилки, сейфы</keywords>
         <keywords_ua>дитячий сейф - скарбничка number bank з кодовим замком та купюроприйма, дитячий сейф скарбничка, купити дитячий сейф, дитячі скарбнички, сейфи</keywords_ua>
       <vendorCode>DRT-13734</vendorCode><price>721</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-11458" selling_type="u" available="true">
+<offer id="DRT-11458" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>133</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/11/11458_88324a61f47f.jpg</picture>
@@ -12938,7 +12938,7 @@ WIFI частота роботи: 2.412-2.484 GHz&lt;br&gt;
         <keywords>ручной инфракрасный массажер body innovation, ручной инфракрасный массажер, купить ручной инфракрасный, массажеры</keywords>
         <keywords_ua>інфрачервоний ручний масажер body innovation, інфрачервоний ручний масажер, купити інфрачервоний ручний, масажери</keywords_ua>
       <vendorCode>DRT-51803</vendorCode><price>777</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-51809" selling_type="r" available="true">
+<offer id="DRT-51809" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>432</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/51/51809_e575a5ef5d2c.jpg</picture>
