@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-11 07:38">
+<yml_catalog date="2026-12-12 02:30">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -2739,7 +2739,7 @@ Chopper 2 в 1 будет служить кухонной доской для н
         <keywords>прививочный секатор садовые ножницы professional grafting tool секатор, прививочный секатор садовые, купить прививочный секатор, дом и сад</keywords>
         <keywords_ua>садові ножиці - секатор professional grafting tool для щеплення підріз, садові ножиці секатор, купити садові ножиці, дім і сад</keywords_ua>
       <vendorCode>DRT-64008</vendorCode><price>322</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-61007" selling_type="r" available="true">
+<offer id="DRT-61007" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>93</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/61/61007_145260b4a527.jpeg</picture>
@@ -22304,7 +22304,7 @@ Cтрана производитель: Китай&lt;br&gt;
         <keywords>настольная песочная 3d картина – антистресс с подсветкой песчаный пейз, настольная песочная картина, купить настольная песочная, интерактивные игрушки</keywords>
         <keywords_ua>настільна пісочна 3d картина – антистрес з підсвіткою піщаний пейзаж р, настільна пісочна картина, купити настільна пісочна, інтерактивні іграшки</keywords_ua>
       <vendorCode>DRT-52565</vendorCode><price>483</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-55446" selling_type="u" available="true">
+<offer id="DRT-55446" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>127</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/55/55446_bfbcbbfb23f0.png</picture>
@@ -24210,7 +24210,7 @@ Baby Shower Cap - Регулируемый козырек для мытья го
         <keywords>туристический раскладной шезлонг с металлическим каркасом 180х56х30см,, туристический раскладной шезлонг, купить туристический раскладной, садовая мебель</keywords>
         <keywords_ua>туристичний розкладний шезлонг з металевим каркасом 180х56х30см, 4,5кг, туристичний розкладний шезлонг, купити туристичний розкладний, садові меблі</keywords_ua>
       <vendorCode>DRT-52424</vendorCode><price>3626</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-52445" selling_type="u" available="true">
+<offer id="DRT-52445" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>457</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/52/52445_6ce1f869f757.jpg</picture>
