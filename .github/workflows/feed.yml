@@ -21,6 +21,11 @@ jobs:
       - name: Protovar availability (fixed prices)
         continue-on-error: true
         run: python3 feed/build_protovar.py
+      - name: Konkurent (fixed prices, availability from supplier)
+        continue-on-error: true
+        run: python3 feed/build_konkurent.py
+        env:
+          KONKURENT_FEED_URL: ${{ secrets.KONKURENT_FEED_URL }}
       - name: Commit
         run: |
           git config user.name "feed-bot"
@@ -28,4 +33,5 @@ jobs:
           git add feed/prom.xml feed/new.xml feed/arts_new.txt
           git add feed/pyramex.xml || true
           git add feed/protovar.xml feed/protovar_state.csv || true
+          git add feed/konkurent.xml feed/konkurent_state.csv || true
           git diff --cached --quiet || (git commit -m "Оновлено фід Prom" && git push)
