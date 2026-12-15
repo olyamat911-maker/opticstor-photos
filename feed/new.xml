@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-14 19:20">
+<yml_catalog date="2026-12-15 15:27">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -9143,7 +9143,7 @@ https://www.youtube.com/watch?v=nenvx9ksiHY&lt;/p&gt; &lt;p&gt;Діапазон 
 Колір білий;&lt;/p&gt;</description_ua>
         <keywords>водонагреватель проточный на кран с душем water faucet &amp; shower с нижн, водонагреватель проточный кран, купить водонагреватель проточный, бойлеры, водонагреватели</keywords>
         <keywords_ua>проточний водонагрівач на кран з душем water faucet &amp; shower з нижнім, проточний водонагрівач кран, купити проточний водонагрівач, бойлери, водонагрівачі</keywords_ua>
-      <vendorCode>DRT-51257</vendorCode><price>1113</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-51257</vendorCode><price>1204</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-51266" selling_type="r" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>73</categoryId>
@@ -24840,7 +24840,7 @@ Baby Shower Cap - Регулируемый козырек для мытья го
 Діаметр: 12 см&lt;/p&gt;</description_ua>
         <keywords>аварийная лампа с крючком solar emergency charging lamp 2022, аварийная лампа крючком, купить аварийная лампа, lamp 2022, ip65, фонари, фонарики и led светильники</keywords>
         <keywords_ua>аварійна лампа з гачком solar emergency charging lamp 2022, аварійна лампа гачком, купити аварійна лампа, lamp 2022, ip65, ліхтарі, ліхтарики та led світильники</keywords_ua>
-      <vendorCode>DRT-52517</vendorCode><price>392</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-52517</vendorCode><price>434</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-52519" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>350</categoryId>
@@ -39314,7 +39314,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>противопролежневый матрас с насосом для профилактики пролежней, противопролежневый матрас насосом, купить противопролежневый матрас, красота и здоровье</keywords>
         <keywords_ua>протипролежневий матрац з насосом для профілактики пролежнів, протипролежневий матрац насосом, купити протипролежневий матрац, краса і здоров'я</keywords_ua>
       <vendorCode>DRT-56648</vendorCode><price>2303</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-56663" selling_type="u" available="true">
+<offer id="DRT-56663" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>103</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/56/56663_6fea41a82469.jpg</picture>
