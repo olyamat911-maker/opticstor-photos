@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-15 15:27">
+<yml_catalog date="2026-12-16 08:36">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -13741,7 +13741,7 @@ Wi-Fi репітер для збільшення покриття маршрут
         <keywords>набор контейнеров для хранения еды, сыпучих и круп food storage contai, набор контейнеров для, купить набор контейнеров, кухонные аксессуары</keywords>
         <keywords_ua>набір контейнерів food storage container set для зберігання їжі, сипки, набір контейнерів food, купити набір контейнерів, кухонні аксесуари</keywords_ua>
       <vendorCode>DRT-51901</vendorCode><price>994</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-51902" selling_type="u" available="true">
+<offer id="DRT-51902" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>197</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/51/51902_231f6ba928a7.jpg</picture>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-15 15:27">
+<yml_catalog date="2026-12-16 08:36">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -291,7 +291,7 @@
 <offer id="DRT-51882" available="true"><price>385</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51882</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Дитячі бездротові Bluetooth навушники Cat Y47 з мікрофоном та котячими вушками, що світяться</name></offer>
 <offer id="DRT-51885" available="true"><price>784</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51885</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Ігровий набір Тир з мішенями Стрілянина з бластеру по гравітрону Space Wars BLD Toys B3229</name></offer>
 <offer id="DRT-51901" available="true"><price>994</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51901</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Набір контейнерів FOOD Storage Container Set для зберігання їжі, сипких та круп • 7 ємностей з герметичними кришками</name></offer>
-<offer id="DRT-51902" available="true"><price>336</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51902</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Смарт-термос для напоїв із сенсорним індикатором температури та ситечком Smart CUP ∙ Термокружка з нержавіючої сталі, 500 мл</name></offer>
+<offer id="DRT-51902" available="false"><price>336</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51902</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Смарт-термос для напоїв із сенсорним індикатором температури та ситечком Smart CUP ∙ Термокружка з нержавіючої сталі, 500 мл</name></offer>
 <offer id="DRT-51941" available="true"><price>651</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51941</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Універсальна пересувна стійка - вішалка для одягу з поличками Coat Rack</name></offer>
 <offer id="DRT-51947" available="true"><price>784</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51947</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Настільна дискова плита Domotec MS-5811 на 1 конфорку ∙ Електроплита одноконфоркова, 1500Вт</name></offer>
 <offer id="DRT-51958" available="true"><price>511</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51958</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Потужний вологостійкий та протиударний монокуляр TJ 40x60 монокль з подвійним фокусуванням у чохлі</name></offer>
