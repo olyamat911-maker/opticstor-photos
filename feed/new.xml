@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-16 08:36">
+<yml_catalog date="2026-12-16 19:28">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -20826,7 +20826,7 @@ Cтрана производитель: Китай&lt;br&gt;
         <keywords>стол для рисования детский с проектором и доской, стол для рисования, купить стол для, столы</keywords>
         <keywords_ua>столик для малювання з проектором та дошкою, столик для малювання, купити столик для, столи</keywords_ua>
       <vendorCode>DRT-51402</vendorCode><price>455</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-51403" selling_type="u" available="false">
+<offer id="DRT-51403" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>447</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/51/51403_42555f537794.jpeg</picture>
@@ -25021,7 +25021,7 @@ Baby Shower Cap - Регулируемый козырек для мытья го
         <keywords>лента для подвязки растений graft strap, 20 х 25 м, лента для подвязки, купить лента для, дом и сад</keywords>
         <keywords_ua>стрічка для підвязування рослин graft strap, 20 х 25 м, стрічка для підвязування, купити стрічка для, дім і сад</keywords_ua>
       <vendorCode>DRT-52536</vendorCode><price>399</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-52538" selling_type="u" available="true">
+<offer id="DRT-52538" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>340</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/52/52538_2d00a8089950.jpg</picture>
@@ -33517,7 +33517,7 @@ Siurn — сучасний ультразвуковий відлякувач к�
         <param name="Виробник">SEONTV</param>
         <param name="Код запчастини">55940</param>
       <vendorCode>DRT-55940</vendorCode><price>238</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-55942" selling_type="u" available="true">
+<offer id="DRT-55942" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>73</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/55/55942_c57a32ce3150.jpg</picture>
@@ -35009,7 +35009,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>термокружка unique un-1072, купить термокружка unique, un-1072, unique, кухонная посуда и аксессуары</keywords>
         <keywords_ua>термокружка unique un-1072, купити термокружка unique, un-1072, unique, кухонний посуд та аксесуари</keywords_ua>
       <vendorCode>DRT-56257</vendorCode><price>434</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-56263" selling_type="u" available="true">
+<offer id="DRT-56263" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>159</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/56/56263_7a3dc2593a1e.jpg</picture>
@@ -36110,7 +36110,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>эластичный бандаж на локоть компрессионный налокотник, эластичный бандаж локоть, купить эластичный бандаж, красота и здоровье</keywords>
         <keywords_ua>еластичний бандаж на лікоть компресійний налокітник, еластичний бандаж лікоть, купити еластичний бандаж, краса і здоров'я</keywords_ua>
       <vendorCode>DRT-56380</vendorCode><price>238</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-56382" selling_type="u" available="true">
+<offer id="DRT-56382" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>103</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/56/56382_6c46aa12037c.jpg</picture>
@@ -49971,7 +49971,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>настольная смарт лампа-ночник 3 в 1 rgb g2388 с беспроводной зарядкой, настольная смарт лампа-ночник, купить настольная смарт, g2388, rgb 2388, фонари, фонарики и led светильники</keywords>
         <keywords_ua>настільна смарт-лампа-нічник 3 в 1 rgb g2388 з бездротовою зарядкою, настільна смарт-лампа-нічник rgb, купити настільна смарт-лампа-нічник, g2388, rgb 2388, ліхтарі, ліхтарики та led світильники</keywords_ua>
       <vendorCode>DRT-57177</vendorCode><price>686</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57181" selling_type="u" available="true">
+<offer id="DRT-57181" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>334</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/57/57181_771985e16524.jpg</picture>
@@ -57164,7 +57164,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>машинка детская с led подсветкой и вращением toy and cx-865 интерактив, машинка детская led, купить машинка детская, cx-865, радиоуправляемые игрушки, квадрокоптеры</keywords>
         <keywords_ua>машинка дитяча з led підсвіткою та обертанням toy and cx-865 інтеракти, машинка дитяча led, купити машинка дитяча, cx-865, радіокеровані іграшки, квадрокоптери</keywords_ua>
       <vendorCode>DRT-57484</vendorCode><price>378</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57496" selling_type="u" available="true">
+<offer id="DRT-57496" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>103</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/dytyachyy-trykolisnyy-samokat-18-4-z-batkivskoyu-ruchkoyu-bo-17554.jpg</picture>
@@ -59632,7 +59632,7 @@ Circular Saw X-510 допомагає виконувати розпил швид
         <keywords>набор акриловых маркеров map-02, набор акриловых маркеров, купить набор акриловых, map-02, наборы для рисования</keywords>
         <keywords_ua>набір акрилових маркерів map-02, набір акрилових маркерів, купити набір акрилових, map-02, набори для малювання</keywords_ua>
       <vendorCode>DRT-57586</vendorCode><price>273</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57587" selling_type="u" available="true">
+<offer id="DRT-57587" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>111</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/nabir-akrylovykh-markeriv-map-03-markery-dlya-malyuvannya-de-17648.jpg</picture>
@@ -59833,7 +59833,7 @@ Circular Saw X-510 допомагає виконувати розпил швид
         <keywords>набор акриловых маркеров map-04, набор акриловых маркеров, купить набор акриловых, map-04, наборы для рисования</keywords>
         <keywords_ua>набір акрилових маркерів map-04, набір акрилових маркерів, купити набір акрилових, map-04, набори для малювання</keywords_ua>
       <vendorCode>DRT-57588</vendorCode><price>525</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57591" selling_type="u" available="true">
+<offer id="DRT-57591" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>111</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/nabir-akrylovykh-markeriv-map-07-markery-dlya-malyuvannya-de-17653.jpg</picture>
