@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-17 01:47">
+<yml_catalog date="2026-12-17 09:54">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -896,7 +896,7 @@
 <offer id="DRT-56962" available="true"><price>665</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56962</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Прожектор LED настінний LL-68T сенсорний вуличний із сонячною панеллю та пультом</name></offer>
 <offer id="DRT-56963" available="true"><price>784</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56963</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Прожектор LED настінний YT-66 сенсорний вуличний із сонячною панеллю та пультом</name></offer>
 <offer id="DRT-56973" available="true"><price>322</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56973</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Нічник-лампа 3D Кристал акумуляторний із сенсорним керуванням та 3 режимами 26 см</name></offer>
-<offer id="DRT-56980" available="true"><price>273</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56980</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Кульки для холодильника Fridge Balls для усунення запахів ∙ Поглинач запахів Fridge Balls для дому</name></offer>
+<offer id="DRT-56980" available="true"><price>252</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56980</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Кульки для холодильника Fridge Balls для усунення запахів ∙ Поглинач запахів Fridge Balls для дому</name></offer>
 <offer id="DRT-56981" available="true"><price>238</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56981</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Інтерактивна гра для дітей Qunxing Крокодил-дантист ∙ Настільна гра Крокодил-дантист для дітей</name></offer>
 <offer id="DRT-56983" available="true"><price>1232</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56983</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Електричний масажер для шиї та плечей Shoulders &amp; Neck ∙ Професійний масажер Shoulders &amp; Neck для спини та шиї з підігрівом</name></offer>
 <offer id="DRT-56990" available="true"><price>7616</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-56990</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Вулична PTZ камера відеоспостереження з LED-лампою та сонячною панеллю SPM-XA01</name></offer>
