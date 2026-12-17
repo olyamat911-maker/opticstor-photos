@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-17 09:54">
+<yml_catalog date="2026-12-17 17:56">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -450,7 +450,7 @@ SW2: 7,5-21,0 Мгц;&lt;/p&gt; &lt;p&gt;- телескопічна антена
         <keywords>led лампа для маникюра sun 5 48w+lcd для полимеризации сушки геля и ге, led лампа для, купить led лампа, товары для маникюра и педикюра</keywords>
         <keywords_ua>led лампа для манікюру sun 5 48w+lcd для полімеризації сушки гелю та г, led лампа для, купити led лампа, товари для манікюру та педикюру</keywords_ua>
       <vendorCode>DRT-61138</vendorCode><price>665</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-61038" selling_type="u" available="true">
+<offer id="DRT-61038" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>127</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/61/61038_44df4373260d.jpeg</picture>
@@ -6123,7 +6123,7 @@ Relax and Ton&lt;br&gt;
         <keywords>самоочищающийся акриловый аквариум для рыбок my fun fish мини-аквариум, самоочищающийся акриловый аквариум, купить самоочищающийся акриловый, tv-shop</keywords>
         <keywords_ua>акриловий акваріум для рибок my fun fish самоочисний міні-акваріум з к, акриловий акваріум для, купити акриловий акваріум, tv-shop</keywords_ua>
       <vendorCode>DRT-79131</vendorCode><price>490</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-60608" selling_type="r" available="true">
+<offer id="DRT-60608" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>87</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/60/60608_cb90a6159ff9.jpeg</picture>
@@ -21327,7 +21327,7 @@ Cтрана производитель: Китай&lt;br&gt;
         <keywords>набор двусторонних художественных маркеров для скетчинга 24 шт / марке, набор двусторонних художественных, купить набор двусторонних, наборы для рисования</keywords>
         <keywords_ua>набір двосторонніх художніх маркерів для скетчингу 24 шт. / маркери дл, набір двосторонніх художніх, купити набір двосторонніх, набори для малювання</keywords_ua>
       <vendorCode>DRT-13801</vendorCode><price>273</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-13803" selling_type="u" available="true">
+<offer id="DRT-13803" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>111</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/13/13803_37ed0def9f8e.jpeg</picture>
@@ -40354,7 +40354,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>минималистичная магнитная лампа 2000 ма, минималистичная магнитная лампа, купить минималистичная магнитная, usb 1492, светильники</keywords>
         <keywords_ua>мінімалістична магнітна лампа 2000 ма, мінімалістична магнітна лампа, купити мінімалістична магнітна, usb 1492, світильники</keywords_ua>
       <vendorCode>DRT-56723</vendorCode><price>455</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-56724" selling_type="u" available="true">
+<offer id="DRT-56724" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>79</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/56/56724_b5d6d611ae38.jpg</picture>
@@ -41452,7 +41452,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>разъёмные формы разные unique un-1703 3 в 1, разъёмные формы разные, купить разъёмные формы, un-1703, unique, кухонная посуда и аксессуары</keywords>
         <keywords_ua>роз’ємні форми різні unique un-1703 3 в 1, роз’ємні форми різні, купити роз’ємні форми, un-1703, unique, кухонний посуд та аксесуари</keywords_ua>
       <vendorCode>DRT-56810</vendorCode><price>567</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-56811" selling_type="r" available="true">
+<offer id="DRT-56811" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>81</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/56/56811_177aa27b037c.png</picture>
@@ -46431,7 +46431,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>отпугиватель собак ultrasonic dog reppeler zf-851 с фонариком, отпугиватель собак ultrasonic, купить отпугиватель собак, zf-851, отпугиватели животных и насекомых</keywords>
         <keywords_ua>відлякувач собак ultrasonic dog reppeler zf-851 з ліхтариком, відлякувач собак ultrasonic, купити відлякувач собак, zf-851, відлякувачі тварин та комах</keywords_ua>
       <vendorCode>DRT-57025</vendorCode><price>511</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57026" selling_type="r" available="true">
+<offer id="DRT-57026" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>319</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/57/57026_8f1a19668045.jpg</picture>
@@ -58665,7 +58665,7 @@ Circular Saw X-510 допомагає виконувати розпил швид
 • Поєднує функціональність, візуальну привабливість і практичність&lt;/p&gt;</description_ua>
         <keywords>стол макияжный stl-md 99 розовый с led-зеркалом сердце и пуфиком 100 с, стол макияжный stl-md, купить стол макияжный, md 99, товары для дома</keywords>
         <keywords_ua>стіл макіяжний stl-md 99 рожевий з led-дзеркалом серце і пуфиком 100 с, стіл макіяжний stl-md, купити стіл макіяжний, md 99, товари для дому</keywords_ua>
-      <vendorCode>DRT-57538</vendorCode><price>6874</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-57538</vendorCode><price>7280</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-57540" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>83</categoryId>
@@ -59732,7 +59732,7 @@ Circular Saw X-510 допомагає виконувати розпил швид
         <keywords>набор акриловых маркеров map-03, набор акриловых маркеров, купить набор акриловых, map-03, наборы для рисования</keywords>
         <keywords_ua>набір акрилових маркерів map-03, набір акрилових маркерів, купити набір акрилових, map-03, набори для малювання</keywords_ua>
       <vendorCode>DRT-57587</vendorCode><price>322</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57588" selling_type="u" available="true">
+<offer id="DRT-57588" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>111</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/nabir-akrylovykh-markeriv-map-04-markery-dlya-malyuvannya-de-17649.jpg</picture>
@@ -75362,7 +75362,7 @@ S7 USB добре підійде тим, хто хоче отримати про
         <keywords>триммер для волос vgr v-377 синий, триммер для волос, купить триммер для, v-377, vgr, мужские бритвы</keywords>
         <keywords_ua>тример для волосся vgr v-377 синій, тример для волосся, купити тример для, v-377, vgr, чоловічі бритви</keywords_ua>
       <vendorCode>DRT-57987</vendorCode><price>2415</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57988" selling_type="u" available="true">
+<offer id="DRT-57988" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>77</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/trymer-dlya-volossya-vgr-v-383-akumulyatorna-mashynka-dlya-s-18055.jpg</picture>
