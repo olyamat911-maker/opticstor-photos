@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-16 19:28">
+<yml_catalog date="2026-12-17 01:47">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -28732,7 +28732,7 @@ USB-виходи: 2 порти (5V/2A)&lt;/p&gt; &lt;p&gt;Комплектаці
         <keywords>электрический мини-шуруповерт 47 в 1 в кейсе ly-83, электрический мини-шуруповерт кейсе, купить электрический мини-шуруповерт, ly-83, шуруповерты, дрели и гайковерты</keywords>
         <keywords_ua>електричний міні-шуроповерт 47 в 1 у кейсі ly-83, електричний міні-шуроповерт кейсі, купити електричний міні-шуроповерт, ly-83, шуруповерти, дрилі та гайковерти</keywords_ua>
       <vendorCode>DRT-55503</vendorCode><price>602</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-55505" selling_type="u" available="true">
+<offer id="DRT-55505" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>81</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/55/55505_3ca8a4f88a40.png</picture>
