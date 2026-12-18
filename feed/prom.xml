@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-18 05:26">
+<yml_catalog date="2026-12-18 12:49">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -934,7 +934,7 @@
 <offer id="DRT-57141" available="true"><price>938</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57141</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Щипці для волосся VGR V-518 з LED-дисплеєм ∙ Випрямляч VGR V-51 з турмаліновими пластинами</name></offer>
 <offer id="DRT-57145" available="true"><price>3724</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57145</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Машинка для стрижки VGR V-001 для стрижки волосся ∙ Професійна та зручна машинка VGR V-001</name></offer>
 <offer id="DRT-57154" available="true"><price>1190</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57154</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Ігрова годівниця для повільного харчування та розвитку інтелекту вихованця ∙ Інтерактивна годівниця для собак</name></offer>
-<offer id="DRT-57155" available="true"><price>1918</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57155</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Магнітний селфі-монітор 3.97'' з пультом ∙ Компактний портативний селфі-монітор 3.97'' для телефону</name></offer>
+<offer id="DRT-57155" available="false"><price>1918</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57155</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Магнітний селфі-монітор 3.97'' з пультом ∙ Компактний портативний селфі-монітор 3.97'' для телефону</name></offer>
 <offer id="DRT-57157" available="false"><price>609</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57157</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Тример для бороди та вусів V-055 ∙ Машинка для стрижки VGR V-055</name></offer>
 <offer id="DRT-57158" available="true"><price>3255</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57158</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Портативна шабельна пила-лобзик 48V ∙ Акумуляторний електролобзик з 2 акумуляторами</name></offer>
 <offer id="DRT-57159" available="false"><price>889</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-57159</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Повітряний тир Hover Blast для дітей ∙ Інтерактивна гра Encora Hover Shot Target Game</name></offer>
