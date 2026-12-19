@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-19 19:07">
+<yml_catalog date="2026-12-19 23:53">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -232,7 +232,7 @@
 <offer id="1HERC724-BIF20" available="true"><price>3540</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>1HERC724-BIF20</vendorCode><name>Окуляри біфокальні фотохромні (захисні) Global Vision Hercules-7 Bifocal (+2.0) photochromic (clear), фотохромні прозорі</name></offer>
 <offer id="1HERC724-BIF25" available="true"><price>3540</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>1HERC724-BIF25</vendorCode><name>Окуляри біфокальні фотохромні (захисні) Global Vision Hercules-7 Bifocal (+2.5) photochromic (clear), фотохромні прозорі</name></offer>
 <offer id="2RX6400" available="true"><price>660</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>2RX6400</vendorCode><name>RX-6400, діоптрійна вставка для маски V2G-XP</name></offer>
-<offer id="1RXB1" available="true"><price>708</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>1RXB1</vendorCode><name>RX-insert B1-Load  (діоптрійна вставка для Ballistech-1 та LoadOut)</name></offer>
+<offer id="1RXB1" available="true"><price>828</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>1RXB1</vendorCode><name>RX-insert B1-Load  (діоптрійна вставка для Ballistech-1 та LoadOut)</name></offer>
 <offer id="2ХС3-10П" available="true"><price>588</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>2ХС3-10П</vendorCode><name>Окуляри захисні з ущільнювачем Pyramex XS3 Plus (clear) Anti-Fog, прозорі</name></offer>
 <offer id="1СЬЮЗИ" available="true"><price>1020</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>1СЬЮЗИ</vendorCode><name>Окуляри захисні Global Vision Suzy-Q (gradient smoke) чорні (з градієнтом)</name></offer>
 <offer id="GV-CRUIS-PRPL" available="true"><price>780</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>GV-CRUIS-PRPL</vendorCode><name>Окуляри захисні Global Vision Cruisin (purple), фіолетові</name></offer>
@@ -443,7 +443,7 @@
 <offer id="PM-ZTKCOM-CL" available="true"><price>384</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>PM-ZTKCOM-CL</vendorCode><name>Захисні окуляри Pyramex Ztek (clear) Combo, прозорі (беруші в комплекті)</name></offer>
 <offer id="PM-ITEK-BLU" available="true"><price>420</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>PM-ITEK-BLU</vendorCode><name>Окуляри захисні Pyramex Itek (infinity blue) блідо-блакитні</name></offer>
 <offer id="PM-EAR5-DP1000" available="false"><price>179</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>PM-EAR5-DP1000</vendorCode><name>Беруші Pyramex DP1000 упаковка 5 пар (захист слуху SNR 38 дБ)</name></offer>
-<offer id="PM-EAR-RP3001PC" available="true"><price>107</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>PM-EAR-RP3001PC</vendorCode><name>Беруші багаторазові зі шнурком в кейсі Pyramex RP3001PC (захист слуху SNR 30 дБ)</name></offer>
+<offer id="PM-EAR-RP3001PC" available="false"><price>107</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>PM-EAR-RP3001PC</vendorCode><name>Беруші багаторазові зі шнурком в кейсі Pyramex RP3001PC (захист слуху SNR 30 дБ)</name></offer>
 <offer id="PM-EAR-RP4000" available="false"><price>59</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>PM-EAR-RP4000</vendorCode><name>Беруші багаторазові Pyramex RP4000 (захист слуху SNR 31 дБ)</name></offer>
 <offer id="PM-MUF-PM9010" available="false"><price>1068</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>PM-MUF-PM9010</vendorCode><name>Навушники протишумні захисні Pyramex PM9010 (захист слуху NRR 22 дБ), сірі</name></offer>
 <offer id="PM-3022-GRN" available="true"><price>1188</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>PM-3022-GRN</vendorCode><name>Навушники протишумні захисні Pyramex PM3022 (захист слуху SNR 30.4 дБ), кольору олива</name></offer>
@@ -516,7 +516,7 @@
 <offer id="PM-ITEK-CL1M" available="true"><price>540</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>PM-ITEK-CL1M</vendorCode><name>Окуляри захисні Pyramex Itek (clear) Super Anti-Fog H2MAX, прозорі</name></offer>
 <offer id="PM-LZ-KIT" available="true"><price>4740</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>PM-LZ-KIT</vendorCode><name>Окуляри захисні зі змінними лінзами Browning® Black Label Tactical™ Landing Zone (змінні лінзи)</name></offer>
 <offer id="BS-MESH-BK" available="true"><price>36</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>BS-MESH-BK</vendorCode><name>Мішечок для окулярів 17х8 см (black), чорний</name></offer>
-<offer id="GV-RXASTRO" available="true"><price>660</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>GV-RXASTRO</vendorCode><name>RX-adaptor Astro, діоптрична вставка для окулярів Astro</name></offer>
+<offer id="GV-RXASTRO" available="true"><price>828</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>GV-RXASTRO</vendorCode><name>RX-adaptor Astro, діоптрична вставка для окулярів Astro</name></offer>
 <offer id="GV-AVIA3-GR" available="true"><price>1428</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>GV-AVIA3-GR</vendorCode><name>Окуляри захисні Global Vision Aviator-3 (gray), сірі зі з'ємним ущільнювачем із синтетичної "шкіри"</name></offer>
 <offer id="GV-RXTGR-CL" available="true"><price>2040</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>GV-RXTGR-CL</vendorCode><name>Окуляри під діоптрії Global Vision RX-T Сrystal Gray (rx-able) (clear), прозорий в двокольоровій оправі</name></offer>
 <offer id="GV-KIKB-CL123" available="true"><price>3540</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>GV-KIKB-CL123</vendorCode><name>Окуляри фотохромні захисні з поляризацією Global Vision Kickback-Z Polarized+Photochromic (light gray) Anti-Fog</name></offer>
