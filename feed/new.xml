@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-19 09:15">
+<yml_catalog date="2026-12-19 15:03">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -1107,7 +1107,7 @@ USB-кабель або 4 батареї ААА (в комплект не вхо
         <keywords>ночник - проектор звездное небо star master dream вращение 360° белый, ночник проектор звездное, купить ночник проектор, tv-shop</keywords>
         <keywords_ua>нічник - проектор зіркове небо star master dream обертання 360° біле +, нічник проектор зіркове, купити нічник проектор, tv-shop</keywords_ua>
       <vendorCode>DRT-64005</vendorCode><price>364</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-45289" selling_type="r" available="true">
+<offer id="DRT-45289" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>68</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/45/45289_b898ed9d97f8.jpeg</picture>
@@ -1148,7 +1148,7 @@ USB-кабель або 4 батареї ААА (в комплект не вхо
         <keywords_ua>антивідблискові окуляри для водіння hd vision 2 шт в комплекті, антивідблискові окуляри для, купити антивідблискові окуляри, аксесуари для авто</keywords_ua>
         <param name="Виробник">Digital</param>
         <param name="Код запчастини">45289</param>
-      <vendorCode>DRT-45289</vendorCode><price>259</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-45289</vendorCode><price>273</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-45326" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>105</categoryId>
@@ -1486,7 +1486,7 @@ i&gt;За рахунок того, що даний прилад працює в�
         <keywords>телескопическая двойная стойка - вешалка для одежды и обуви double pol, телескопическая двойная стойка, купить телескопическая двойная, horse 160, мебель для прихожей</keywords>
         <keywords_ua>телескопічна подвійна стійка - вішалка для одягу та взуття double pole, телескопічна подвійна стійка, купити телескопічна подвійна, horse 160, меблі для передпокою</keywords_ua>
       <vendorCode>DRT-62003</vendorCode><price>602</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-65012" selling_type="r" available="true">
+<offer id="DRT-65012" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>181</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/65/65012_a4ed038cda76.jpeg</picture>
@@ -1560,7 +1560,7 @@ i&gt;За рахунок того, що даний прилад працює в�
 працює від двох батарейок типу ААА (в комплект не входять)&lt;/p&gt;</description_ua>
         <keywords>инфракрасный термометр non contact, инфракрасный термометр non, купить инфракрасный термометр, термометры</keywords>
         <keywords_ua>інфрачервоний термометр non contact, інфрачервоний термометр non, купити інфрачервоний термометр, термометри</keywords_ua>
-      <vendorCode>DRT-65012</vendorCode><price>371</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-65012</vendorCode><price>511</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-45048" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>87</categoryId>
@@ -8457,7 +8457,7 @@ https://www.youtube.com/watch?v=nenvx9ksiHY&lt;/p&gt; &lt;p&gt;Діапазон 
         <keywords>набор двусторонних художественных маркеров для скетчинга 36 шт / марке, набор двусторонних художественных, купить набор двусторонних, наборы для рисования</keywords>
         <keywords_ua>набір двосторонніх художніх маркерів для скетчингу 36 шт. / маркери дл, набір двосторонніх художніх, купити набір двосторонніх, набори для малювання</keywords_ua>
       <vendorCode>DRT-13802</vendorCode><price>287</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-60619" selling_type="u" available="true">
+<offer id="DRT-60619" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>111</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/60/60619_03259177824a.jpg</picture>
@@ -10081,7 +10081,7 @@ https://www.youtube.com/watch?v=nenvx9ksiHY&lt;/p&gt; &lt;p&gt;Діапазон 
 Комплектація: USB-кабель, штатив, підставка, нічник&lt;/p&gt;</description_ua>
         <keywords>лампа с проекцией заката, лампа проекцией заката, купить лампа проекцией, светильники</keywords>
         <keywords_ua>лампа із проекцією заходу, лампа проекцією заходу, купити лампа проекцією, світильники</keywords_ua>
-      <vendorCode>DRT-51399</vendorCode><price>322</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-51399</vendorCode><price>371</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-51401" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>169</categoryId>
@@ -22539,7 +22539,7 @@ Cтрана производитель: Китай&lt;br&gt;
         <keywords>слайсер – дозатор для сливочного масла и сыра butter &amp; cheese cutter, слайсер дозатор для, купить слайсер дозатор, кухонные аксессуары</keywords>
         <keywords_ua>слайсер – дозатор для вершкового масла та сиру butter &amp; cheese cutter, слайсер дозатор для, купити слайсер дозатор, кухонні аксесуари</keywords_ua>
       <vendorCode>DRT-52601</vendorCode><price>434</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-52602" selling_type="r" available="true">
+<offer id="DRT-52602" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>97</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/52/52602_cdd023c68d66.jpg</picture>
@@ -24773,7 +24773,7 @@ Baby Shower Cap - Регулируемый козырек для мытья го
         <keywords>аккумуляторная ловушка для комаров electric shock, аккумуляторная ловушка для, купить аккумуляторная ловушка, отпугиватели животных и насекомых</keywords>
         <keywords_ua>акумуляторна пастка для комарів electric shock, акумуляторна пастка для, купити акумуляторна пастка, відлякувачі тварин та комах</keywords_ua>
       <vendorCode>DRT-52501</vendorCode><price>735</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-52505" selling_type="u" available="true">
+<offer id="DRT-52505" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>81</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/52/52505_1_a9551b36d136.jpg</picture>
@@ -33339,7 +33339,7 @@ Siurn — сучасний ультразвуковий відлякувач к�
         <keywords>портативный блендер для смузи juicer yc-02, портативный блендер для, купить портативный блендер, yc-02, миксеры, блендеры, кухонные комбайны</keywords>
         <keywords_ua>портативний блендер для смузі juicer yc-02, портативний блендер для, купити портативний блендер, yc-02, міксери, блендери, кухонні комбайни</keywords_ua>
       <vendorCode>DRT-55929</vendorCode><price>371</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-55931" selling_type="u" available="true">
+<offer id="DRT-55931" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>197</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/55/55931_d81a882f2a69.jpg</picture>
@@ -47789,7 +47789,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>насадка-болгарка на дрель / шуруповёрт 308m, насадка-болгарка дрель шуруповёрт, купить насадка-болгарка дрель, сверла, насадки и экстракторы</keywords>
         <keywords_ua>насадка-болгарка на дриль / шуруповерт 308m, насадка-болгарка дриль шуруповерт, купити насадка-болгарка дриль, свердла, насадки та екстрактори</keywords_ua>
       <vendorCode>DRT-57063</vendorCode><price>434</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57091" selling_type="r" available="true">
+<offer id="DRT-57091" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>73</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/57/57091_8a0b3faed4f3.jpg</picture>
@@ -47883,7 +47883,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
 &lt;p&gt;&lt;strong&gt;Вдалих покупок!&lt;/strong&gt;&lt;/p&gt;</description_ua>
         <keywords>универсальный электромассажер для ног и стоп shiatsu foot massager рол, универсальный электромассажер для, купить универсальный электромассажер, массажеры</keywords>
         <keywords_ua>універсальний електромасажер для ніг і стоп shiatsu foot massager роли, універсальний електромасажер для, купити універсальний електромасажер, масажери</keywords_ua>
-      <vendorCode>DRT-57091</vendorCode><price>5586</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-57091</vendorCode><price>5775</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-57101" selling_type="r" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>343</categoryId>
@@ -70909,7 +70909,7 @@ S7 USB добре підійде тим, хто хоче отримати про
         <keywords>аккумуляторный пылесос raf r.8740 120 вт, аккумуляторный пылесос raf, купить аккумуляторный пылесос, raf, пылесосы, электровеники, швабры</keywords>
         <keywords_ua>акумуляторний пилосос raf r.8740 120 вт, акумуляторний пилосос raf, купити акумуляторний пилосос, raf, пилососи, електровіники, швабри</keywords_ua>
       <vendorCode>DRT-57892</vendorCode><price>5635</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57906" selling_type="u" available="true">
+<offer id="DRT-57906" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>215</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/skrynka-dlya-yuvelirnykh-prykras-xl-1644-pid-derevo-orhanayz-17970.jpg</picture>
