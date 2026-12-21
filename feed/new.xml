@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-21 10:38">
+<yml_catalog date="2026-12-21 21:04">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -1647,7 +1647,7 @@ Snap N Grip – інструмент, який підкорив увесь св�
         <keywords>датчик движения gsm сигнализации, 433 hz датчики для охраняемого помещ, датчик движения gsm, купить датчик движения, видеонаблюдение и охранные системы</keywords>
         <keywords_ua>датчик руху gsm сигналізації, 433 hz датчики для охорони приміщення, н, датчик руху gsm, купити датчик руху, відеоспостереження та охоронні системи</keywords_ua>
       <vendorCode>DRT-45222</vendorCode><price>532</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-52013" selling_type="r" available="true">
+<offer id="DRT-52013" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>433</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/52/52013_ea23b043b47a.jpeg</picture>
@@ -3048,7 +3048,7 @@ USB кабель&lt;br&gt;
         <keywords>электрическая пемза для ног find back pedi vac, электрическая пемза для, купить электрическая пемза, товары для маникюра и педикюра</keywords>
         <keywords_ua>електрична пемза для ніг find back pedi vac, електрична пемза для, купити електрична пемза, товари для манікюру та педикюру</keywords_ua>
       <vendorCode>DRT-78007</vendorCode><price>322</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-66129" selling_type="u" available="true">
+<offer id="DRT-66129" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>205</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/66/66129_5d5c40d73735.jpeg</picture>
@@ -4221,7 +4221,7 @@ SpO2 Діапазон вимірювання 0% ~ 100% (дозвіл 1%).&lt;br&
         <keywords>складной телескопический стул telescopic stool, складной телескопический стул, купить складной телескопический, стулья</keywords>
         <keywords_ua>складний телескопічний стілець telescopic stool, складний телескопічний стілець, купити складний телескопічний, стільці</keywords_ua>
       <vendorCode>DRT-63103</vendorCode><price>574</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-79001" selling_type="r" available="true">
+<offer id="DRT-79001" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>433</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/79/79001_adf8a3e8389a.jpeg</picture>
@@ -4283,7 +4283,7 @@ SpO2 Діапазон вимірювання 0% ~ 100% (дозвіл 1%).&lt;br&
 - Багатофункціональна сфера застосування&lt;/p&gt; &lt;p&gt;Дана LED лампа не вимагає спеціального обладнання для роботи від електричної розетки. Просто підключивши світлодіодну лампу і додавши улюблену, відповідну нагоди музику, ви зможете зробити не забутим будь-яке свято. Ваше свято вдасться на славу, а гості повеселяться від душі.&lt;/p&gt; &lt;p&gt;Світлодіодну диско-лампу LED, що обертається, можна використовувати як для проведення великих заходів у розважальних закладах, так і для сімейних урочистостей, а також хлопчаків, дівич-вечорів, зустрічах друзів і однокласників, в загальному скрізь де планується музика, танці, веселощі та відмінний настрій.&lt;/p&gt;</description_ua>
         <keywords>вращающаяся диско - лампа с патроном led lamp rgb диско шар smq01, вращающаяся диско лампа, купить вращающаяся диско, smq01, диско лампы, шары, лазерные проекторы</keywords>
         <keywords_ua>диско - лампа з патроном, що обертається led lamp rgb диско куля smq01, диско лампа патроном,, купити диско лампа, smq01, диско-лампи, кулі, лазерні проєктори</keywords_ua>
-      <vendorCode>DRT-79001</vendorCode><price>238</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-79001</vendorCode><price>252</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-79085" selling_type="r" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>73</categoryId>
@@ -24079,7 +24079,7 @@ Baby Shower Cap - Регулируемый козырек для мытья го
         <keywords>многоуровневый органайзер для украшений и аксессуаров, многоуровневый органайзер для, купить многоуровневый органайзер, ld-688, товары для дома</keywords>
         <keywords_ua>багаторівневий органайзер для прикрас та аксесуарів, багаторівневий органайзер для, купити багаторівневий органайзер, ld-688, товари для дому</keywords_ua>
       <vendorCode>DRT-52391</vendorCode><price>392</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-52394" selling_type="u" available="true">
+<offer id="DRT-52394" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>83</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/52/52394_d36b3754eb62.jpg</picture>
@@ -30753,7 +30753,7 @@ Hoffmans НМ-8840 — это современный электрический 
         <keywords>вентилятор для сушки ресниц мини безлопастной, вентилятор для сушки, купить вентилятор для, вентиляторы</keywords>
         <keywords_ua>вентилятор для сушки вій міні безлопастний, вентилятор для сушки, купити вентилятор для, вентилятори</keywords_ua>
       <vendorCode>DRT-55744</vendorCode><price>322</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-55748" selling_type="u" available="true">
+<offer id="DRT-55748" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>209</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/55/55748_f140708b0051.jpg</picture>
@@ -36688,7 +36688,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>стул для дома с мягким сиденьем акриловой спинкой и колесиками, стул для дома, купить стул для, стулья</keywords>
         <keywords_ua>стілець для дому з м’яким сидінням акриловою спинкою та коліщатками, стілець для дому, купити стілець для, стільці</keywords_ua>
       <vendorCode>DRT-56461</vendorCode><price>1022</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-56467" selling_type="u" available="true">
+<offer id="DRT-56467" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>81</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/56/56467_b0a329b9b60d.jpg</picture>
