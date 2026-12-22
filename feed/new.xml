@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-22 02:41">
+<yml_catalog date="2026-12-22 10:16">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -2052,7 +2052,7 @@ JBL Charge 2+ незамінна річ у компанії з друзями а
         <param name="Виробник">Digital</param>
         <param name="Код запчастини">65020</param>
       <vendorCode>DRT-65020</vendorCode><price>231</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-79090" selling_type="u" available="true">
+<offer id="DRT-79090" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>73</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/79/79090_6e12e1f02491.jpeg</picture>
@@ -19761,7 +19761,7 @@ Amazon Pro 32GB також постачається з адаптером, що 
         <keywords>набор емкостей - карусель для специй спецовница на подставке spice car, набор емкостей карусель, купить набор емкостей, кухонные аксессуары</keywords>
         <keywords_ua>набір ємностей - карусель для спецій спецівниця на підставці spice car, набір ємностей карусель, купити набір ємностей, кухонні аксесуари</keywords_ua>
       <vendorCode>DRT-51964</vendorCode><price>903</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-51965" selling_type="u" available="true">
+<offer id="DRT-51965" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>83</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/51/51965_94534e9cba78.jpeg</picture>
@@ -35725,7 +35725,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <keywords>настольная лампа ночник rose diamond с пультом, настольная лампа ночник, купить настольная лампа, светильники</keywords>
         <keywords_ua>настільна лампа нічник rose diamond з пультом, настільна лампа нічник, купити настільна лампа, світильники</keywords_ua>
       <vendorCode>DRT-56334</vendorCode><price>322</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-56338" selling_type="u" available="true">
+<offer id="DRT-56338" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>81</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/56/56338_5725ed5e7cc0.png</picture>
@@ -59531,7 +59531,7 @@ Circular Saw X-510 допомагає виконувати розпил швид
         <keywords>детский игровой манеж 130×130×65 см ma710, детский игровой манеж, купить детский игровой, ma710, товары для детей</keywords>
         <keywords_ua>дитячий ігровий манеж 130×130×65 см ma710, дитячий ігровий манеж, купити дитячий ігровий, ma710, товари для дітей</keywords_ua>
       <vendorCode>DRT-57585</vendorCode><price>2240</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57586" selling_type="u" available="true">
+<offer id="DRT-57586" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>111</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/nabir-akrylovykh-markeriv-map-02-markery-dlya-malyuvannya-de-17647.jpg</picture>
