@@ -1,6 +1,6 @@
 from xml.sax.saxutils import escape
 R='https://raw.githubusercontent.com/olyamat911-maker/opticstor-photos/main/'
-V='?v=4'
+V='?v=5'
 NOTE_U='Діоптрію вкажіть у коментарі до замовлення. Діоптрії уточнюйте в коментарях або в приватних повідомленнях у Viber.'
 NOTE_R='Диоптрию укажите в комментарии к заказу. Диоптрии уточняйте в комментариях или в личных сообщениях в Viber.'
 base_u=['окуляри для зору','окуляри з діоптріями','готові окуляри з діоптріями','окуляри для читання','окуляри для зору недорого','купити окуляри для зору','окуляри для зору ціна','окуляри для зору в наявності','окуляри з діоптріями інтернет магазин','дешеві окуляри для зору','окуляри для зору з доставкою по Україні','готові окуляри для зору Україна','окуляри для зору замовити онлайн','окуляри для зору Укрпошта','окуляри для корекції зору','металеві окуляри з діоптріями','окуляри в металевій оправі для зору','чоловічі окуляри для зору','жіночі окуляри для зору','окуляри для тата','окуляри для мами','окуляри для бабусі','окуляри для дідуся']
@@ -61,7 +61,8 @@ for k,x in P.items():
     par=[('Тип','Очки с диоптриями'),('Пол','Унисекс'),('Производитель','Без бренда'),('Материал','Металл'),('Тип очковых линз','Монофокальные'),('Тип линз по материалу',x['lens'])]
     pars=''.join(f'<param name="{a}">{escape(b)}</param>' for a,b in par)
     if x['mn']: pars+=f'<param name="Мінімальна оптична сила" unit="дптр">{x["mn"]}</param><param name="Максимальна оптична сила" unit="дптр">{x["mx"]}</param>'
-    if x['pd']: pars+=f'<param name="Міжзіницева відстань (PD)" unit="мм">{x["pd"]}</param>'
+    dm={'A':(56,20,150),'B':(56,20,140),'C':(56,20,140),'D':(56,18,140),'E':(56,20,140)}[k]
+    pars+=f'<param name="Ширина лінзи (мм)">{dm[0]}</param><param name="Висота лінзи (мм)">35</param><param name="Міст (мм)">{dm[1]}</param><param name="Довжина завушника (мм)">{dm[2]}</param><param name="Міжзінична відстань (PD)">62-64</param>'
     pics=''.join('<picture>'+R+'zaya-'+p+'.jpg'+V+'</picture>' for p in x['pics'])
     items.append(f'<item id="{x["code"]}" selling_type="r" available="true"><presence_sure>true</presence_sure><categoryId>9301</categoryId><vendorCode>{x["code"]}</vendorCode><name>{escape(x["ru"])}</name><name_ua>{escape(x["ua"])}</name_ua><priceuah>800</priceuah>{pics}<description>{escape(dr)}</description><keywords>{escape(", ".join(kr))}</keywords><keywords_ua>{escape(", ".join(ku))}</keywords_ua><description_ua>{escape(du)}</description_ua>{pars}</item>')
 open('/home/claude/opticstor-photos/feed/zaya_once.xml','w',encoding='utf8').write('<?xml version="1.0" encoding="UTF-8"?>\n<shop><catalog><category id="9301">Окуляри для зору</category></catalog><items>\n'+'\n'.join(items)+'\n</items></shop>\n')
