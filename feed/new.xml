@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-23 01:25">
+<yml_catalog date="2026-12-23 10:04">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -9463,7 +9463,7 @@ https://www.youtube.com/watch?v=nenvx9ksiHY&lt;/p&gt; &lt;p&gt;Діапазон 
         <param name="Материал">Пластик</param>
         <param name="Особенности">Движимая</param>
       <vendorCode>DRT-61303</vendorCode><price>322</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-13802" selling_type="u" available="true">
+<offer id="DRT-13802" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>111</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/13/13802_e85dedaa84e0.jpg</picture>
@@ -15390,7 +15390,7 @@ Wi-Fi репітер для збільшення покриття маршрут
         <param name="Тип">Термос</param>
         <param name="Тип термоса">Питьевой</param>
       <vendorCode>DRT-51902</vendorCode><price>336</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-51941" selling_type="u" available="true">
+<offer id="DRT-51941" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>455</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/51/51941_51f9bc480d05.jpg</picture>
@@ -29875,7 +29875,7 @@ Ultrapods Pro – це бездротові навушники, які поєд�
         <keywords_ua>сушарка для посуду, сушарка для посуду на раковину, складна сушарка для посуду, підвісна сушарка для посуду, сушарка над раковиною, сушарка для посуду на кухню, сітка для сушіння посуду, компактна сушарка для посуду, сушарка для тарілок і чашок, складна сушарка на раковину, сушарка для посуду platform, органайзер для кухні над раковиною</keywords_ua>
         <param name="Тип">Сушилка для посуды|Складная</param>
       <vendorCode>DRT-55197</vendorCode><price>406</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-55209" selling_type="r" available="true">
+<offer id="DRT-55209" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>83</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/55/55209_f73edafcc79f.jpg</picture>
@@ -69554,7 +69554,7 @@ S7 USB добре підійде тим, хто хоче отримати про
         <param name="Триммер для окантовки">Да</param>
         <param name="Материал лезвий">Нержавеющая сталь</param>
         <param name="Назначение">Для стрижки головы|Для бороды и усов|Многофункциональный</param>
-      <vendorCode>DRT-57655</vendorCode><price>805</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-57655</vendorCode><price>882</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-57657" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>123</categoryId>
@@ -82470,7 +82470,7 @@ S7 USB добре підійде тим, хто хоче отримати про
         <param name="Тип питания">Аккумулятор</param>
         <param name="Щеточка для чистки">Да</param>
         <param name="Тип прибора">Триммер</param>
-      <vendorCode>DRT-57986</vendorCode><price>511</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-57986</vendorCode><price>546</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-57987" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>77</categoryId>
