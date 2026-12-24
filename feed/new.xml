@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-24 10:26">
+<yml_catalog date="2026-12-24 18:46">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -1312,7 +1312,7 @@ Hoverball или летающий мяч – это интересная нов�
         <param name="Упаковка">Коробка</param>
         <param name="Вес" unit="г">350</param>
       <vendorCode>DRT-45326</vendorCode><price>406</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-45076" selling_type="u" available="true">
+<offer id="DRT-45076" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>313</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/45/45076_dbedd121ed33.jpeg</picture>
@@ -24756,7 +24756,7 @@ Cтрана производитель: Китай&lt;br&gt;
         <param name="Тип лампы">Светодиодная</param>
         <param name="Особенности">Регулируемая яркость|Таймер</param>
       <vendorCode>DRT-11749</vendorCode><price>434</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-11750" selling_type="u" available="true">
+<offer id="DRT-11750" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>133</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/11/11750_53b632c0c950.png</picture>
@@ -50776,7 +50776,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <param name="Тип">Электрический массажер</param>
         <param name="Вид массажного воздействия">Разминание|Вибрация|Роликовый массаж|Инфракрасное прогревание</param>
       <vendorCode>DRT-56983</vendorCode><price>1232</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-56990" selling_type="r" available="true">
+<offer id="DRT-56990" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>338</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/56/56990_facf1cd165cd.png</picture>
@@ -69417,7 +69417,7 @@ S7 USB добре підійде тим, хто хоче отримати про
         <param name="Назначение">Для стрижки головы|Для бороды и усов|Для тела|Для носа и ушей|Многофункциональный</param>
         <param name="Насадка для стрижки бороды и усов">Да</param>
       <vendorCode>DRT-57654</vendorCode><price>1008</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57655" selling_type="u" available="true">
+<offer id="DRT-57655" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>123</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/mashynka-dlya-stryzhky-vgr-v-937-dlya-volossya-ta-borody-aku-17717.jpg</picture>
@@ -80217,7 +80217,7 @@ S7 USB добре підійде тим, хто хоче отримати про
         <param name="Тип питания">Аккумулятор</param>
         <param name="Применение">На открытом воздухе или внутри помещения</param>
       <vendorCode>DRT-57935</vendorCode><price>623</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57936" selling_type="u" available="true">
+<offer id="DRT-57936" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>105</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/dron-mashynka-f1-g58-z-pinoplastu-radiokerovana-litayucha-ma-18001.jpg</picture>
@@ -85145,7 +85145,7 @@ S7 USB добре підійде тим, хто хоче отримати про
         <param name="Материал">Металл</param>
         <param name="Назначение">Бытовое</param>
       <vendorCode>DRT-58046</vendorCode><price>350</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-58049" selling_type="u" available="true">
+<offer id="DRT-58049" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>83</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/mlynok-dlya-soli-ta-pertsyu-2-v-1-and-1167-z-nerzhaviyuchoyi-18117.jpg</picture>
