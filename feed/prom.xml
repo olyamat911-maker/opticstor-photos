@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 18:44">
+<yml_catalog date="2026-12-26 01:12">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -264,7 +264,7 @@
 <offer id="DRT-51669" available="true"><price>791</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51669</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Тренажер – еспандер для фітнесу та тренувань Lutino Multi Function Puller Багатофункціональний силовий тренажер для рук, спини</name></offer>
 <offer id="DRT-51670" available="true"><price>1169</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51670</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Ролери для фітнесу та спорту Lutino Wheel rollers push up Bars Workout</name></offer>
 <offer id="DRT-51686" available="true"><price>308</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51686</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Спіральна плойка для укладання волосся NOVA 2007A ∙ Стайлер для укладання та створення локонів</name></offer>
-<offer id="DRT-51703" available="true"><price>525</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51703</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Вуличний ліхтар із сонячною панеллю LED Solar Street Light BL BK 120-6COB</name></offer>
+<offer id="DRT-51703" available="false"><price>525</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51703</vendorCode><quantity_in_stock>0</quantity_in_stock><name>Вуличний ліхтар із сонячною панеллю LED Solar Street Light BL BK 120-6COB</name></offer>
 <offer id="DRT-51705" available="true"><price>441</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51705</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Побутовий вакууматор Vacuum Sealer ZKFK-001 Вакуумний пакувальник продуктів</name></offer>
 <offer id="DRT-51710" available="true"><price>420</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51710</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Бездротові сенсорні навушники Redmi AirDots в зарядному кейсі</name></offer>
 <offer id="DRT-51719" available="true"><price>301</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>DRT-51719</vendorCode><quantity_in_stock>1</quantity_in_stock><name>Фрезер домашній портативний для манікюру та педикюру Flawless Salon Nails</name></offer>
