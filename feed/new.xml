@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-26 10:03">
+<yml_catalog date="2026-12-26 17:41">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -28011,7 +28011,7 @@ Baby Shower Cap - Регулируемый козырек для мытья го
         <param name="Тип питания">USB-порт компьютера</param>
         <param name="Тип установки">Настольный</param>
       <vendorCode>DRT-52519</vendorCode><price>497</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-52520" selling_type="r" available="true">
+<offer id="DRT-52520" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>97</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/52/52520_a80ecc7901a7.jpg</picture>
@@ -29551,7 +29551,7 @@ Baby Shower Cap - Регулируемый козырек для мытья го
         <param name="Высота" unit="мм">300</param>
         <param name="Ширина" unit="мм">200</param>
       <vendorCode>DRT-55176</vendorCode><price>2639</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-55179" selling_type="u" available="true">
+<offer id="DRT-55179" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <picture>https://dropt.in.ua/image/catalog/products/55/55179_0c185e938440.jpg</picture>
         <picture>https://dropt.in.ua/image/catalog/products/55/55179_e7fac5762a03.jpg</picture>
@@ -75597,7 +75597,7 @@ S7 USB добре підійде тим, хто хоче отримати про
         <param name="Назначение">Бытовое</param>
         <param name="Цвет">Белый</param>
       <vendorCode>DRT-57827</vendorCode><price>6111</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57829" selling_type="u" available="true">
+<offer id="DRT-57829" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>471</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/dytyacha-parta-zi-stiltsem-rehulovana-z-lampoyu-ta-pidstavko-17893.jpg</picture>
@@ -93366,7 +93366,7 @@ S7 USB добре підійде тим, хто хоче отримати про
         <param name="Материал">Пластик</param>
         <param name="Назначение">Бытовое</param>
       <vendorCode>DRT-58246</vendorCode><price>707</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-58249" selling_type="u" available="true">
+<offer id="DRT-58249" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>447</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/zhurnalnyy-stolyk-d-03-korychnevyy-kompaktnyy-kavovyy-ta-pry-18318.jpg</picture>
