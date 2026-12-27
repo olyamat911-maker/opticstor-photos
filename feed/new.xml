@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-27 05:48">
+<yml_catalog date="2026-12-27 13:21">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -19221,7 +19221,7 @@ Amazon Pro 32GB також постачається з адаптером, що 
         <param name="Тип конструктора">Магнитный</param>
         <param name="Количество деталей" unit="шт">64</param>
       <vendorCode>DRT-52723</vendorCode><price>378</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-52726" selling_type="r" available="true">
+<offer id="DRT-52726" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>83</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/52/52726_aefed8356b64.png</picture>
@@ -19268,7 +19268,7 @@ Amazon Pro 32GB також постачається з адаптером, що 
         <param name="Высота" unit="мм">80</param>
         <param name="Количество предметов в наборе">6</param>
         <param name="Тип">Набор для специй</param>
-      <vendorCode>DRT-52726</vendorCode><price>392</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-52726</vendorCode><price>385</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-52736" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>83</categoryId>
@@ -25510,7 +25510,7 @@ Baby Shower Cap - Регулируемый козырек для мытья го
         <param name="Материал">Полиэстер</param>
         <param name="Назначение">Для автомобиля</param>
       <vendorCode>DRT-54006</vendorCode><price>749</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-54013" selling_type="r" available="true">
+<offer id="DRT-54013" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>97</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/54/54013_a40af37315a6.png</picture>
@@ -61437,7 +61437,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <param name="Материал каркаса">сталь</param>
         <param name="Складная конструкция для хранения и транспортировки">Да</param>
       <vendorCode>DRT-57428</vendorCode><price>3626</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57433" selling_type="u" available="true">
+<offer id="DRT-57433" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>459</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/57/57433_a3dc09cdf7c2.jpg</picture>
