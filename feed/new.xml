@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-28 01:07">
+<yml_catalog date="2026-12-28 11:34">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -2267,7 +2267,7 @@ JBL Charge 2+ незамінна річ у компанії з друзями а
         <param name="Ширина" unit="мм">45</param>
         <param name="Длина" unit="мм">2600</param>
       <vendorCode>DRT-65020</vendorCode><price>231</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-79090" selling_type="u" available="false">
+<offer id="DRT-79090" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>73</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/79/79090_6e12e1f02491.jpeg</picture>
@@ -2324,7 +2324,7 @@ JBL Charge 2+ незамінна річ у компанії з друзями а
         <param name="Материал">Пластик</param>
         <param name="Материал корпуса">Пластик</param>
         <param name="Функциональность массажера">Антицеллюлитный массаж</param>
-      <vendorCode>DRT-79090</vendorCode><price>392</price><quantity_in_stock>1</quantity_in_stock></offer>
+      <vendorCode>DRT-79090</vendorCode><price>455</price><quantity_in_stock>1</quantity_in_stock></offer>
 <offer id="DRT-63006" selling_type="u" available="true">
         <currencyId>UAH</currencyId>
         <categoryId>152</categoryId>
@@ -32449,7 +32449,7 @@ USB-виходи: 2 порти (5V/2A)&lt;/p&gt; &lt;p&gt;Комплектаці
         <param name="Ширина" unit="мм">250</param>
         <param name="Назначение">Универсальное</param>
       <vendorCode>DRT-55505</vendorCode><price>273</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-55508" selling_type="u" available="true">
+<offer id="DRT-55508" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>318</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/55/55508_ecd6e10dd5db.jpg</picture>
@@ -55691,7 +55691,7 @@ Jordan Judy LED Makeup Mirror — це стильне дзеркало з під
         <param name="Ширина" unit="см">11.4</param>
         <param name="Форма">Круглая</param>
       <vendorCode>DRT-57181</vendorCode><price>455</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-57183" selling_type="u" available="true">
+<offer id="DRT-57183" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>209</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/57/57183_5e3db3b247b2.jpg</picture>
