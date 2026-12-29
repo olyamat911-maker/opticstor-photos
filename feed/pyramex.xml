@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-29 17:17">
+<yml_catalog date="2026-12-29 23:41">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -212,6 +212,7 @@
 <offer id="4БИФ3-20П20" available="true"><price>1428</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>4БИФ3-20П20</vendorCode><name>Окуляри біфокальні поляризаційні BluWater Bifocal-3 (+2.0) Polarized (gray) (чорна біфокальна лінза з діоптріями)</name></offer>
 <offer id="4БИФ3-20П25" available="true"><price>1428</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>4БИФ3-20П25</vendorCode><name>Окуляри біфокальні поляризаційні BluWater Bifocal-3 (+2.5) Polarized (gray) (чорна біфокальна лінза з діоптріями)</name></offer>
 <offer id="4БИФ3-20П30" available="true"><price>948</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>4БИФ3-20П30</vendorCode><name>Окуляри біфокальні поляризаційні BluWater Bifocal-3 (+3.0) Polarized (gray) (чорна біфокальна лінза з діоптріями)</name></offer>
+<offer id="4ВИН1БИФ-Д2.5" available="true"><price>3540</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>4ВИН1БИФ-Д2.5</vendorCode><name>Окуляри біфокальні поляризаційні (захисні) BluWater Winkelman-1 polarized (+2.5 bifocal) (gray) (чорна біфокальна лінза з</name></offer>
 <offer id="0АНТИ" available="true"><price>18</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>0АНТИ</vendorCode><name>Anti-Fog серветка "AF" (салфетка для очистки и борьбы с запотеванием)</name></offer>
 <offer id="0ФОГБ" available="true"><price>30</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>0ФОГБ</vendorCode><name>Anti-Fog серветка "FB" / "FogBuster PMX" (серветки від запотівання)</name></offer>
 <offer id="0ПОПЛ3" available="true"><price>420</price><currencyId>UAH</currencyId><categoryId>1</categoryId><vendorCode>0ПОПЛ3</vendorCode><name>Шнурок-поплавок BluWater BW, синій</name></offer>
