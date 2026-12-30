@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-30 06:33">
+<yml_catalog date="2026-12-30 17:01">
 <shop>
 <name>OpticStor</name>
 <company>OpticStor</company>
@@ -17714,7 +17714,7 @@ Finishing Touch Flawless Cleanse має сотні напрочуд м'яких 
         <param name="Назначение">Общего назначения</param>
         <param name="Чехол для хранения и транспортировки">Да</param>
       <vendorCode>DRT-52628</vendorCode><price>462</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-52634" selling_type="r" available="true">
+<offer id="DRT-52634" selling_type="r" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>292</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/52/52634_16cf8091632d.jpg</picture>
@@ -23080,7 +23080,7 @@ XXL завантажувальний отвір та безпечний штов
         <param name="Размещение">Настольное</param>
         <param name="Форма">Круглая</param>
       <vendorCode>DRT-51339</vendorCode><price>392</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-51351" selling_type="u" available="true">
+<offer id="DRT-51351" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>319</categoryId>
         <picture>https://dropt.in.ua/image/catalog/products/51/51351_75728a5a01c1.jpeg</picture>
@@ -97117,7 +97117,7 @@ S7 USB добре підійде тим, хто хоче отримати про
         <param name="Количество температурных режимов">1</param>
         <param name="Поворот шнура на 360 градусов">Да</param>
       <vendorCode>DRT-58321</vendorCode><price>826</price><quantity_in_stock>1</quantity_in_stock></offer>
-<offer id="DRT-58326" selling_type="u" available="true">
+<offer id="DRT-58326" selling_type="u" available="false">
         <currencyId>UAH</currencyId>
         <categoryId>444</categoryId>
         <picture>https://dropt.in.ua/image/cache/prom/catalog/nabir-rybalskykh-snastey-kar183-410-shtuk-u-keysi-komplekt-s-18394.jpg</picture>
